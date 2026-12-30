@@ -35,6 +35,7 @@ Copy a folder, rename it, and change what is in it. Each one works as it is.
 - **[BepInEx](https://github.com/BepInEx/BepInEx)** loads mods into the game.
 - **[BHL Library](https://github.com/Master3307/BHL-Library)** is the shared engine. Mods hand it what they want to add or change, and it takes care that they don't get in each other's way.
 - **[BHL Mod Manager](https://github.com/Master3307/BHL-Mod-Manager)** shows, installs and updates mods inside the game, and tells the player about clashes.
+- **[BHL Mod List](https://github.com/Master3307/BHL-Mod-List)** has every mod, and the manager shows it in the game. Yours can be on it too.
 
 <h2>❕・Credits</h2>
 
