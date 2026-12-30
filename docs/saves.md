@@ -64,6 +64,24 @@ The game doesn’t save these. It works them out from your attributes, skills an
 
 It stays with this character. It stops counting if you remove the Save Editor, and counts again when you install it again.
 
+## Learn a skill early
+
+In **Skills** of the Save Editor, you can learn any skill and passive, in any order. The trainers cope with it: they skip what you know and teach the next one you don’t.
+
+Without mods, **New Game+** is the quick way to collect them all: you start again at level 1 and keep your skills.
+
+A skill only does something while it is in one of your places. That matters most for the passives that allow weapons:
+
+| Passive | Allows |
+| --- | --- |
+| Archery | Bows in the second slot |
+| Shield Training | Shields in the second slot |
+| Dual Wield | A second one-handed weapon |
+| Colossal Weapons | Two-handed weapons |
+| Staff Master | Staffs |
+
+From version 1.2.1, the editor puts a new skill into the first free place by itself. If no place is free, open your inventory, then **Skills** or **Passive**, and choose it there.
+
 ## Copies from the Save Editor
 
 The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) makes a copy of a character each time before it changes something. To go back, click the gear beside your character, then the pencil, and open **Copies**.

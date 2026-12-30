@@ -96,7 +96,7 @@ If your mod can’t run without another one, such as the library, say so in two 
 | `link` | Its project on GitHub |
 | `version` | The oldest version that works, such as `1.1.0`. You can leave this line out. In your code, it is a second text: `[BepInDependency("…", "1.1.0")]`. |
 
-**Where do I find the GUID of another mod?** Look for `[BepInPlugin(` in its code. The first text after it is the GUID. If you have the mod installed and it has settings, its file in `BepInEx/config` is called the same: `de.mrkoby07.bhl.library.cfg` belongs to `de.mrkoby07.bhl.library`.
+**Where do I find the GUID of another mod?** Open the Mod Manager with <kbd>F1</kbd> and click the mod. The GUID is the small gray text under its name, version and license, also in “Get mods” (Mod Manager 1.2.0 or newer). Without the manager, look for `[BepInPlugin(` in its code. The first text after it is the GUID.
 
 ::: details The GUIDs of all mods on the list
 | Mod | GUID |
