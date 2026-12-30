@@ -25,6 +25,8 @@
 /* light is the parchment */
 :root:not(.dark) {
   color-scheme: light;
+  --marked: #8a4b13;
+  --marked-ink: #fff;
   --panel: #efdcb0;
   --code: #fdf6e3;
   --field: #fdf6e3;
@@ -56,6 +58,8 @@
 
 /* dark is the black part of the window */
 .dark {
+  --marked: var(--gold);
+  --marked-ink: #1a1713;
   --panel: #12100d;
   --code: #12100d;
   --field: #1d1a15;
@@ -83,6 +87,11 @@
   --vp-c-brand-3: #a55d1c;
   --vp-c-brand-soft: #ffd15926;
   --vp-code-color: #ffdf8e;
+}
+
+::selection {
+  background: var(--marked);
+  color: var(--marked-ink);
 }
 
 /* The bar on top and the list of pages are a little darker than the page, in both modes. */
@@ -234,11 +243,38 @@
   color: var(--vp-c-text-2) !important;
 }
 
+/* A search as wide as the bar allows is easier to find and to hit. */
+@media (width >= 768px) {
+  #local-search {
+    flex: 1;
+    max-width: 360px;
+    margin-right: 20px;
+  }
+  .DocSearch-Button {
+    height: 44px;
+  }
+  .DocSearch-Button .DocSearch-Button-Placeholder {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+  .DocSearch-Button .DocSearch-Search-Icon {
+    top: 0;
+    width: 18px;
+    height: 18px;
+  }
+  .DocSearch-Button .DocSearch-Button-Keys {
+    margin-left: auto;
+  }
+}
 /* on phones the search is only its symbol, beside the menu's */
 @media (width < 768px) {
   .DocSearch-Button {
     border-color: transparent !important;
     background: none !important;
+  }
+  .DocSearch-Button .DocSearch-Search-Icon {
+    width: 22px;
+    height: 22px;
   }
 }
 
