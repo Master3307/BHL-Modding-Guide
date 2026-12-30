@@ -33,6 +33,8 @@ Make a class from `Panel`, and open it with `Panel.Toggle<YourWindow>()`. The li
 | `Write(place, text, size, colour, anchor, wrap)` | Text in the game's font. `Ink` is the colour for the paper. |
 | `Fill(place, colour)` | A plain area |
 
+If you draw something outside of a window, write `GUI.color = Panel.Light(brain);` before it. It then gets dark together with the game when a screen fades. `brain` is the game's `MotherBrain_…` object of that screen.
+
 The window is always 720 high. Use `Width` for the rest, it depends on the screen.
 
 Give your plugin a method `public void OpenMenu()`, then the mod manager has an "Open" button for it.
