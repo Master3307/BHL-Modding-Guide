@@ -48,8 +48,21 @@ With [Save Sharing](https://github.com/Master3307/BHL-Save-Sharing), you do it i
 To get one back, or to add one from a friend, click the button with the arrow between **New** and **Quit**. Then click **Paste** for a text, or put the file into the folder. It becomes a new character and never replaces one of yours. Somebody else’s character is checked first, so a broken one can’t get into your game.
 
 ::: warning The game keeps 20 characters
-It doesn’t tell you when there is no place left: a new or copied character is then simply not saved. Delete one that you don’t need before you make the next. Save Sharing shows how many you have.
+When there is no place left, **New** and **Copy** say “All 20 places are taken”. Delete a character that you don’t need before you make the next. Save Sharing shows how many you have.
+
+Without our [Library](https://github.com/Master3307/BHL-Library) (1.1.1 or newer), the game doesn’t tell you: a new or copied character is then simply not saved.
 :::
+
+## Change crit, speed and other stats
+
+The game doesn’t save these. It works them out from your attributes, skills and equipment. The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) (1.2.0 or newer) can put something on top:
+
+1. Press <kbd>F4</kbd> on the map or in a level.
+2. In **Hero**, scroll down past the attributes.
+3. Click the arrows, or click a number and type another one.
+4. Click **Save changes**.
+
+It stays with this character. It stops counting if you remove the Save Editor, and counts again when you install it again.
 
 ## Copies from the Save Editor
 

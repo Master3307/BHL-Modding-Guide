@@ -30,7 +30,7 @@ These are the mods we know of. In the game, **Get mods** always has the [newest 
 | [Item Spawner](https://github.com/Master3307/BHL-Item-Spawner) | Click an item, and you have it |
 | [Enemy Spawner](https://github.com/Master3307/BHL-Enemy-Spawner) | Fight any enemy or boss you like |
 | [Creative World](https://github.com/Master3307/BHL-Creative-World) | An empty meadow to play around in, on the map under Eston |
-| [Save Editor](https://github.com/Master3307/BHL-Save-Editor) | Change quests, skills and more in your save |
+| [Save Editor](https://github.com/Master3307/BHL-Save-Editor) | Change quests, skills, crit, speed and more in your save |
 
 Many mods also need the [Library](https://github.com/Master3307/BHL-Library). The mod manager installs it by itself.
 
