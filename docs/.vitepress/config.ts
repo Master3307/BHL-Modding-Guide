@@ -19,7 +19,14 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/icon.png' }],
     ['meta', { name: 'theme-color', content: '#efdcb0', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#12100d', media: '(prefers-color-scheme: dark)' }],
-    ['meta', { property: 'og:image', content: `${site}/preview.jpg` }],
+    // Chats only show the picture large if they know its size, or are told so in Twitter's way.
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: name }],
+    ['meta', { property: 'og:image', content: `${site}/card.jpg` }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'Battleheart Legacy Modding Guide. The hero in the clothes of the king, in the market of Eston.' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ],
   markdown: { theme: { light: 'github-light-high-contrast', dark: 'dark-plus' } },
   themeConfig: {
@@ -46,7 +53,7 @@ export default defineConfig({
       ['link', { rel: 'canonical', href: `${site}/${path}` }],
       ['meta', { property: 'og:url', content: `${site}/${path}` }],
       ['meta', { property: 'og:title', content: path ? title : name }],
-      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:description', content: description || about }],
     ];
   },
   /** Every page also as plain Markdown, for "Copy page" and for AI tools, with a list of them in llms.txt. */
