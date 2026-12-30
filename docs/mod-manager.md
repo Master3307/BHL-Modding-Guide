@@ -45,6 +45,14 @@ When you open the manager, it looks for new versions. If there is one, the mod s
 
 To check again later, click **Look for updates** at the bottom. A very new version can take a few minutes to show up.
 
+New versions count from the next start of the game. Click **Restart** at the bottom, and the game closes and opens again by itself. You find the button there as soon as something is waiting for a restart, also after you turned a mod off.
+
+::: warning Restart on the map
+On the map, your game is saved first. Inside a place, such as a town or a cave, the game can’t save. The manager asks you again there, because what you did in that place would be lost.
+:::
+
+The button needs Mod Manager 1.4.0 or newer. The manager can start a program for this, so its own page says that in red. It only ever starts the game.
+
 ::: tip “Library was not updated: The file could not be written”
 Your disk is fine. Mod managers before 1.3.1 couldn’t update the Library right after other mods had changed. Update the Mod Manager first and start the game again. Then update the Library.
 :::
