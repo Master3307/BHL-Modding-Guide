@@ -17,7 +17,7 @@ Is there a file `BepInEx/LogOutput.log` in the game folder? If not, BepInEx isn�
 - Mods are only loaded when the game starts. Start it again after you install one.
 - Look in **My mods** whether it is turned off.
 - “Lacks something it needs”: click **Get what’s missing**.
-- Some mods only work in a certain place. The Enemy Spawner needs a level, and the Save Editor needs the map or the list of characters.
+- Some mods only work in a certain place. The Enemy Spawner needs a level.
 
 ## The game crashes or behaves strangely
 
@@ -33,7 +33,7 @@ GitHub only answers a certain number of questions per hour. Wait an hour and try
 
 ## A key opens two windows
 
-Two mods use the same key. Change it in the settings of one of them.
+Two mods use the same key. Open the mod manager and the tab **Keys**. They are marked in red. Change one of them.
 
 ## Tell the people who made the mod
 
@@ -42,6 +42,6 @@ Click **Website** in the mod manager, then **Issues** on that page. Write down:
 - what you did, and what happened
 - what you expected instead
 - whether you are on Windows, Linux or a Steam Deck
-- the text from `BepInEx/LogOutput.log`, right after it happened
+- the log: in the mod manager, open the tab **Log** and click **Copy all**. If the game doesn’t start, take the text from `BepInEx/LogOutput.log`.
 
 You don’t know which mod it is? Then ask on [Discord](https://discord.gg/px86PYjcyB).

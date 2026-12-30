@@ -31,7 +31,7 @@ This brings back all characters as they were. What you played since then is lost
 
 ## Copies from the Save Editor
 
-The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) makes a copy of a character each time before it changes something. To go back, press <kbd>F4</kbd> and open **Copies**.
+The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) makes a copy of a character each time before it changes something. To go back, click the gear beside your character, then the pencil, and open **Copies**.
 
 ## What happens to my save when I remove a mod?
 

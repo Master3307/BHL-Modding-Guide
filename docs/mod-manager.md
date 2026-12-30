@@ -1,6 +1,6 @@
 # Use the mod manager
 
-Click the puzzle piece on the map or beside your characters, or press <kbd>F1</kbd>.
+Click the puzzle piece on the map or with your characters, or press <kbd>F1</kbd>.
 
 <img src="./pictures/manager.webp" alt="A mod with its details and the buttons Settings, Open, Website, Turn off, Update and Remove" width="1280" height="720">
 
@@ -21,18 +21,42 @@ Choose a mod and click **Settings**. Point at a setting to read what it does. Mo
 
 <img src="./pictures/settings.webp" alt="The settings of a mod with switches and sliders" width="1280" height="720">
 
-With the [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) mod, you also get there from the pause menu in the middle of a level.
+## Choose keys
+
+The tab **Keys** has the keys of all mods in one list. Click one, then press the new key. <kbd>Backspace</kbd> takes the key away.
+
+If two mods use the same key, or the game needs it, it says so in red.
+
+<img src="./pictures/keys.webp" alt="The keys of all mods in one list" width="1280" height="720">
+
+## Open menus without keys
+
+The tab **Menus** has a button for each mod with a menu. <kbd>F2</kbd> opens it too, so that is the only key you have to remember.
+
+<img src="./pictures/menus.webp" alt="A button for each mod with a menu" width="1280" height="720">
+
+With the [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) mod, you also get to the menus and settings from the pause menu in the middle of a level.
 
 ## Update
 
-When you open the manager, it looks for new versions. If there is one, the mod says **Update available**. Nothing is installed until you click it.
+When you open the manager, it looks for new versions. If there is one, the mod says **Update available**. Click **Update** there, or **Update all** at the bottom. Nothing is installed until you do.
 
 ## Turn off or remove
 
 - **Turn off** keeps the mod and its settings for later.
-- **Remove** deletes the mod.
+- **Remove** deletes the mod and its settings. You find it in **My mods** and in **Get mods**.
 
 Both count from the next start of the game.
+
+## Read the log
+
+The tab **Log** shows what your mods did. Problems are red or yellow. Click a line to read all of it.
+
+- **Only problems** hides the rest.
+- **Copy all** copies the log, so you can send it to somebody who helps you.
+- **Console window** opens a second window, which shows the same live while you play.
+
+<img src="./pictures/log.webp" alt="The log with a line for each thing the mods did" width="1280" height="720">
 
 ## What the colours mean
 

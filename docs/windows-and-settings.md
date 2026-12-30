@@ -41,7 +41,7 @@ If you draw something outside of a window, write `GUI.color = Panel.Light(brain)
 
 The window is always 720 high. Use `Width` for the rest, it depends on the screen.
 
-Give your plugin a method `public void OpenMenu()`, then the mod manager has an "Open" button for it.
+Give your plugin a method `public void OpenMenu()`, then your window is in the menu of all mod menus (<kbd>F2</kbd>), and the mod manager has an "Open" button for it.
 
 ## To look native
 

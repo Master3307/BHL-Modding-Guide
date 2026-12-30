@@ -16,7 +16,7 @@ These are the mods we know of. In the game, **Get mods** always has the [newest 
 | Mod | What it does |
 | :--- | :--- |
 | [Mod Manager](https://github.com/Master3307/BHL-Mod-Manager) | Get, update and set up mods inside the game |
-| [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) | Options and mod settings in the pause menu |
+| [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) | The game’s options, mod menus and mod settings in the pause menu |
 | [Scrolling](https://github.com/Master3307/BHL-Scrolling) | Use the mouse wheel in your inventory and other lists |
 | [Drops and Shops](https://github.com/Master3307/BHL-Drops-And-Shops) | Shops have every item, and enemies drop more |
 | [Quest Places](https://github.com/Master3307/BHL-Quest-Places) | Play places again that vanish after their quest |
@@ -31,16 +31,17 @@ These are the mods we know of. In the game, **Get mods** always has the [newest 
 | [Creative World](https://github.com/Master3307/BHL-Creative-World) | An empty meadow to play around in, on the map under Eston |
 | [Save Editor](https://github.com/Master3307/BHL-Save-Editor) | Change quests, skills and more in your save |
 
-Many mods also need the [Library](https://github.com/Master3307/BHL-Library). It does nothing you can see. The mod manager installs it by itself.
+Many mods also need the [Library](https://github.com/Master3307/BHL-Library). The mod manager installs it by itself.
 
 ## Which key opens what
 
 | Key | Opens |
 | :---: | :--- |
 | <kbd>F1</kbd> | Mod Manager |
-| <kbd>F4</kbd> | Save Editor, on the map or beside your characters |
+| <kbd>F2</kbd> | A menu of all these menus |
+| <kbd>F4</kbd> | Save Editor |
 | <kbd>F8</kbd> | Item Spawner |
 | <kbd>F9</kbd> | Enemy Spawner, inside a level |
 | <kbd>F11</kbd> | Cheat Menu |
 
-You can change each key in the settings of its mod.
+You can change them all in the mod manager, in the tab **Keys**.

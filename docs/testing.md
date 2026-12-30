@@ -6,7 +6,9 @@
 
 ## Look into the log
 
-`BepInEx/LogOutput.log` has every error with the name of the mod. To see it live, set `Enabled = true` under `[Logging.Console]` in `BepInEx/config/BepInEx.cfg`.
+`BepInEx/LogOutput.log` has every error with the name of the mod. In the game, the [mod manager](./mod-manager#read-the-log) shows it in the tab **Log**. Click **Console window** there to see it live beside the game.
+
+Write to it with `Logger.LogInfo("...")`. Say what your mod did in a full sentence, so players can read it too.
 
 ## What to try
 
