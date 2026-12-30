@@ -27,7 +27,7 @@ A word you don’t know? Look it up in [Words explained](./words.md).
 
 1. Get the templates: open [the guide on GitHub](https://github.com/Master3307/BHL-Modding-Guide), click **Code → Download ZIP** and unpack it.
 2. Copy the folder `templates/1-Basic` to a place of your own.
-3. Open `BasicPlugin.cs` and change the GUID, for example to `com.yourname.fastwalking`. It tells your mod apart from all others.
+3. Open `BasicPlugin.cs` and change the GUID, for example to `com.yourname.fastwalking`. You [make it up yourself](./publishing#guid), and it tells your mod apart from all others.
 4. Open a terminal in that folder and build the mod:
 
    ```sh

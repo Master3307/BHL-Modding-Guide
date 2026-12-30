@@ -11,7 +11,7 @@
 | **Dependency** | Another mod that a mod needs. |
 | **DLL** | A file with finished code. A mod is one `.dll` file. |
 | **Field** | A value in a class, such as the gold in `Database`. |
-| **GUID** | The unmistakable name of a mod, such as `com.yourname.fastwalking`. Players don’t see it. |
+| **GUID** | The unmistakable name of a mod, such as `com.yourname.fastwalking`. Players don’t see it. [You make it up yourself](./publishing#guid). |
 | **Harmony** | The tool that puts your code before or after the game’s own. It comes with BepInEx. |
 | **Hook** or **patch** | A place in the game’s code where yours is added. |
 | **Library** | The mod that other mods share, so that they don’t get in each other’s way. |

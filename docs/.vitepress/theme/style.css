@@ -312,6 +312,12 @@
 .vp-doc tr:nth-child(2n) {
   background: color-mix(in srgb, var(--vp-c-bg-soft) 50%, transparent);
 }
+/* on phones the columns need the room more than the space between them */
+@media (width < 640px) {
+  .vp-doc :is(th, td) {
+    padding: 8px;
+  }
+}
 .vp-doc kbd {
   padding: 2px 8px;
   border: 1px solid var(--field-line);

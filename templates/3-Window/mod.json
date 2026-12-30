@@ -1,6 +1,6 @@
 {
   "name": "Window Template",
-  "description": "A window in the style of the game. F4 opens it.",
+  "description": "A window in the style of the game. F10 opens it.",
   "author": "Your name",
   "homepage": "https://github.com/you/your-mod",
   "license": "MIT",
