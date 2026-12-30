@@ -27,6 +27,8 @@ Make a class from `Panel`, and open it with `Panel.Toggle<YourWindow>()`. The li
 | `Button(place, text, on, size, enabled)` | A button, `true` when it is pressed |
 | `Tab(place, text, colour, open)` | A tab: 0 is red, 1 blue, 2 green |
 | `Slot(place, icon)` | An item slot |
+| `Arrows(place)` | An arrow at each end, `-1` or `1` when one is pressed |
+| `Slider(place, name, now, least, most, step, text)` | A slider, gives back the new value |
 | `Rows(place, count, height, ref scroll, draw)` | A list that scrolls |
 | `Write(place, text, size, colour, anchor, wrap)` | Text in the game's font. `Ink` is the colour for the paper. |
 | `Fill(place, colour)` | A plain area |

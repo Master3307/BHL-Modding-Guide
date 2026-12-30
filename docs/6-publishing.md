@@ -37,6 +37,10 @@ Put `mod.json` and `icon.png` next to your `.csproj`. The templates already buil
 
 The mod manager finds the release through `updates`. GitHub gives every file a fingerprint, and the manager only installs a file that matches it.
 
+## Get on the list
+
+The [mod list](https://github.com/Master3307/BHL-Mod-List) has every mod for the game, and the mod manager shows it to all players. Once your release is out, [ask for a place on it](https://github.com/Master3307/BHL-Mod-List/issues/new/choose).
+
 ## What the manager refuses
 
 Before it installs a mod, the manager looks at what the file could do. Mods that can start programs, call Windows directly, change the registry or load hidden code are refused. So don't use `Process`, `DllImport`, `Microsoft.Win32` or `Assembly.Load`, and don't obfuscate your code. Using the internet or files is allowed, but the player sees it.
