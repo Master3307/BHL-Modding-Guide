@@ -8,6 +8,7 @@ export const groups = [
       { link: '/mod-manager', title: 'Use the mod manager', about: 'Find new mods, change settings, update and remove, all inside the game.' },
       { link: '/mods', title: 'All mods', about: 'What there is, and which key opens what.' },
       { link: '/saves', title: 'Keep your saves safe', about: 'Make a copy, and get it back if something goes wrong.' },
+      { link: '/game-updates', title: 'After a game update', about: 'See which mods still work, and what to do about the others.' },
       { link: '/help', title: 'When something is wrong', about: 'Quick answers to the usual problems.' },
     ],
   },

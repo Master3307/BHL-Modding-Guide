@@ -26,6 +26,7 @@ It lies next to the `.csproj` and is built into the `.dll` as a resource called 
   "author": "Your name",
   "homepage": "https://github.com/you/lucky-coin",
   "license": "MIT",
+  "game": "1.5.3",
   "updates": "https://github.com/you/lucky-coin"
 }
 ```
@@ -39,6 +40,7 @@ You can leave out any line. This is what each one does:
 | `author` | Your name or nickname | Stands beside the version: “Version 1.0.0 by Your name”. |
 | `homepage` | A link to a page about your mod | The button **Website** opens it. |
 | `license` | What others may do with your code, such as `MIT` | Stands under the version. [Choose a license](https://choosealicense.com) explains them. |
+| `game` | The newest version of the game you tested your mod with | Players with another version see a [yellow warning](./game-updates.md#if-you-make-mods). |
 | `updates` | The link to your project on GitHub | The manager looks there for new versions. Without it, players don’t get updates. |
 
 The version and the GUID aren’t in this file. They come from your code.
@@ -160,6 +162,7 @@ if (Chainloader.PluginInfos.ContainsKey("de.mrkoby07.bhl.itemspawner"))
   "author": "Your name",
   "homepage": "https://github.com/you/lucky-coin",
   "license": "MIT",
+  "game": "1.5.3",
   "updates": "https://github.com/you/lucky-coin",
   "needs": [
     {

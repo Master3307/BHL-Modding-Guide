@@ -87,8 +87,8 @@ The tab **Log** shows what your mods did. Problems are red or yellow. Click a li
 | You see | It means |
 | :--- | :--- |
 | Green | All is well |
-| Yellow | Something is waiting, such as an update or a restart |
-| Red | The mod lacks something, didn’t start, or gets in the way of another mod. Click it to read why. |
+| Yellow | Something is waiting, such as an update or a restart, or the mod wasn’t tested with [your version of the game](./game-updates.md) |
+| Red | The mod lacks something, didn’t start, had an error at the start, or gets in the way of another mod. Click it to read why. |
 
 ## Is it safe?
 

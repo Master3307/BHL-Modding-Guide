@@ -19,6 +19,10 @@ Is there a file `BepInEx/LogOutput.log` in the game folder? If not, the loader i
 - “Lacks something it needs”: click **Get what’s missing**.
 - Some mods only work in a certain place. The Enemy Spawner needs a level.
 
+## Mods are yellow or red after a game update
+
+See [After a game update](./game-updates.md).
+
 ## The game crashes or behaves strangely
 
 Find out which mod it is:
