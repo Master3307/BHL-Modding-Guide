@@ -23,7 +23,7 @@ Choose a mod and click **Settings**. Point at a setting to read what it does. Mo
 
 ## Choose keys
 
-The tab **Keys** has the keys of all mods in one list. Click one, then press the new key. <kbd>Backspace</kbd> takes the key away.
+The tab **Keys** has the keys of all mods in one list. Click one, then press the new key. <kbd>Backspace</kbd> takes the key away, and <kbd>Escape</kbd> leaves it as it was.
 
 If two mods use the same key, or the game needs it, it says so in red.
 
@@ -42,6 +42,8 @@ With the [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) mod, you als
 ## Update
 
 When you open the manager, it looks for new versions. If there is one, the mod says **Update available**. Click **Update** there, or **Update all** at the bottom. Nothing is installed until you do.
+
+To check again later, click **Look for updates** at the bottom. A very new version can take a few minutes to show up.
 
 ## Turn off or remove
 

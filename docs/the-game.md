@@ -6,6 +6,12 @@ All logic is in `BHLegacy_Data/Managed/Assembly-UnityScript.dll`. The code belon
 
 </div>
 
+<div class="for-middle">
+
+A page to look things up. `Database:save` means: the method `save` in the class `Database`. You can [hook into](./change-the-game.md) methods, and [read and change](./change-the-game.md#get-at-everything-else) fields. What isn’t here, you [find with ILSpy](./change-the-game.md#find-method).
+
+</div>
+
 <div class="for-beginners">
 
 This page is for looking things up. You don’t have to read all of it: come back when you want to change something and need its name.
@@ -48,7 +54,7 @@ How to use them is in [Change what the game does](./change-the-game.md).
 
 `Database.items` is the list of all items. How many you own is in the item itself.
 
-<div class="for-beginners">
+<div class="for-beginners for-middle">
 
 You set these fields when you [change](./examples.md#change-an-item) or [add](./examples.md#add-a-weapon) an item, for example `item.Field("armor").SetValue(12);`. `armor`, `weaponPower` and `quantity` are whole numbers.
 

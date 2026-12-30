@@ -26,6 +26,45 @@ The game is an old Unity project in UnityScript. This is what differs from C# as
 
 </div>
 
+<div class="for-middle">
+
+Have you written a little code before, in any language? Then this is most of what you need to read a mod. Mods are written in **C#**.
+
+```csharp
+// Everything has a kind. "var" lets the computer work it out.
+int gold = 10;                  // a whole number
+float speed = 1.5f;             // a number with a point needs the f
+bool rich = gold > 100;         // true or false
+string name = "Lucky Coin";     // text
+var bonus = gold * 2;           // also an int
+
+// A method: kind of the answer, name, what it gets
+private int Twice(int number)
+{
+    return number * 2;
+}
+
+// Conditions: == same, != not same, && and, || or, ! not
+if (gold >= 100 && !rich) Logger.LogInfo("Nearly rich");
+else gold += Twice(5);
+
+// A short method without a name, handed over to another one
+Library.ChangeItem(Guid, "Wizard's Robe", item => item.Field("armor").SetValue(12));
+```
+
+- Every instruction ends with `;`, and big and small letters matter.
+- `private` is only for your own class, and `public` for everybody. `void` gives nothing back.
+- `static` belongs to no single object. Methods that the game calls through a [hook](./change-the-game.md) have to be `public static`.
+- BepInEx and Unity call some methods by their names: `Awake()` once when the game starts, and `Update()` for every picture on the screen, so keep that one short.
+
+## What is different here {#different}
+
+- The game is from an old Unity version. The language is new, but some of its tools are missing: no `async`, no `Task`, no `HttpClient`. If the build says that a type doesn’t exist, look for an older way.
+- Your code doesn’t know the game’s classes. You reach them by their names in quotes, with [`Traverse`](./change-the-game.md#get-at-everything-else). So the computer can’t warn you about a typing mistake there. The [log](./testing.md#look-into-the-log) does.
+- After each level, the game makes its objects anew. If you keep one, check with `if (!thing)` whether it is still there.
+
+</div>
+
 <div class="for-beginners">
 
 You don’t have to learn all of programming to make a mod. This page explains what you see in the templates, so that you know what you can change and what has to stay.
@@ -113,6 +152,10 @@ else
 | `a && b` | both are true |
 | <code>a &#124;&#124; b</code> | one of them is true |
 | `!a` | not |
+
+</div>
+
+<div class="for-beginners for-middle">
 
 ## A whole mod
 

@@ -6,7 +6,7 @@ The mod manager shows players a page about each mod: its name, its picture, who 
 
 <img src="./pictures/manager.webp" alt="A mod with its icon and details in the mod manager" width="1280" height="720">
 
-<div class="for-beginners">
+<div class="for-beginners for-middle">
 
 Each template already has a `mod.json`, next to the `.csproj`. Open it in Visual Studio Code and put in your own words. When you build your mod, the file goes into the `.dll` by itself, so you still share only one file.
 
@@ -94,6 +94,7 @@ If your mod can’t run without another one, such as the library, say so in two 
 | `guid` | The GUID of the other mod. Don’t make one up here: copy it exactly, the same in both places. |
 | `name` | What players call it |
 | `link` | Its project on GitHub |
+| `version` | The oldest version that works, such as `1.1.0`. You can leave this line out. In your code, it is a second text: `[BepInDependency("…", "1.1.0")]`. |
 
 **Where do I find the GUID of another mod?** Look for `[BepInPlugin(` in its code. The first text after it is the GUID. If you have the mod installed and it has settings, its file in `BepInEx/config` is called the same: `de.mrkoby07.bhl.library.cfg` belongs to `de.mrkoby07.bhl.library`.
 
@@ -113,6 +114,7 @@ If your mod can’t run without another one, such as the library, say so in two 
 | Pause Menu | `de.mrkoby07.bhl.pausemenu` |
 | Quest Places | `de.mrkoby07.bhl.questplaces` |
 | Save Editor | `de.mrkoby07.bhl.saveeditor` |
+| Save Sharing | `de.mrkoby07.bhl.savesharing` |
 | Scrolling | `de.mrkoby07.bhl.scrolling` |
 | Small Talk | `de.mrkoby07.bhl.smalltalk` |
 :::
@@ -178,6 +180,19 @@ if (Chainloader.PluginInfos.ContainsKey("de.mrkoby07.bhl.itemspawner"))
 ```
 :::
 
+<div class="for-middle">
+
+## Put your code on GitHub {#github}
+
+Players download your mod from GitHub, and the mod manager looks there for new versions.
+
+1. [Make a public repository](https://github.com/new), one for each mod.
+2. Put your code into it, with git or with **Add file → Upload files**: the `.cs` files, the `.csproj`, `mod.json` and the pictures. `mod.json` and `icon.png` belong on the first page, not into a folder.
+3. Leave out `bin`, `obj` and `lib`.
+4. Write the address of the repository into `mod.json`, at `homepage` and `updates`.
+
+</div>
+
 <div class="for-beginners">
 
 ## Put your code on GitHub
@@ -209,6 +224,18 @@ gh release create v1.1.0 bin/Release/net35/LuckyCoin.dll --title "Lucky Coin 1.1
 ```
 
 The manager takes the version from the tag and compares it with the installed one. GitHub gives a SHA-256 for each file, and only a file that matches it is installed. If there are several `.dll` files, it takes the one with the name of the installed file. The GUID has to stay the same.
+
+</div>
+
+<div class="for-middle">
+
+1. Raise the last text in `[BepInPlugin]`, such as `"1.1.0"`. Without a higher number, nobody gets the update.
+2. Build with `dotnet build -c Release`, and try out exactly this `.dll` in the game.
+3. On GitHub, open **Releases** and make a new one. Its tag is `v` and the same version, such as `v1.1.0`.
+4. Attach the `.dll` itself, not a zip. Only one, and always with the same name.
+5. Publish it. The mod manager doesn’t see drafts and pre-releases.
+
+Try it with your second release: put the old version into the game and press <kbd>F1</kbd>. **Update** can then be clicked. If not, look at `updates` in the `mod.json` of the **old** version, and at the number in the tag.
 
 </div>
 

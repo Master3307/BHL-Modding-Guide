@@ -435,11 +435,17 @@
   color: var(--vp-c-text-2);
 }
 
-/* Pages can have two texts, for beginners and for people who know their way around. Only one is there at a time. */
-:root:not(.advanced) .for-advanced,
-.advanced .for-beginners {
+/* Pages can have texts for beginners, for people in between and for people who know their way around. Without a class it is for beginners. */
+:root:not(.middle, .advanced) :is(.for-middle, .for-advanced):not(.for-beginners),
+.middle :is(.for-beginners, .for-advanced):not(.for-middle),
+.advanced :is(.for-beginners, .for-middle):not(.for-advanced) {
   display: none;
 }
+/* A link to a heading must not end behind the bar at the top. */
+html {
+  scroll-padding-top: 110px;
+}
+
 .level {
   display: inline-flex;
   border: 2px solid var(--field-line);
@@ -454,10 +460,16 @@
   font-size: 0.9375rem;
   font-weight: 700;
 }
+@media (max-width: 400px) {
+  .level button {
+    padding-inline: 10px;
+  }
+}
 .level button:hover {
   background: var(--field-over);
 }
-:root:not(.advanced) .level button:first-child,
+:root:not(.middle, .advanced) .level button:first-child,
+.middle .level button:nth-child(2),
 .advanced .level button:last-child {
   background: var(--row);
   color: #fff;

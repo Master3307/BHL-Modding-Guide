@@ -20,13 +20,33 @@ The important classes and methods are in [How the game works](./the-game.md).
 
 </div>
 
+<div class="for-middle">
+
+Mods don’t change the files of the game. They **hook** into its methods: when the game calls one, your code runs before or after it. The tool for it is called Harmony, and it comes with BepInEx.
+
+As an example, you double all experience.
+
+## Find the method {#find-method}
+
+Open `BHLegacy_Data/Managed/Assembly-UnityScript.dll` from the game folder in [ILSpy](https://github.com/icsharpcode/ILSpy/releases/latest). Search with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> for an English word that fits, such as `gainXP`:
+
+```csharp
+public virtual void gainXP(int howMuch)
+```
+
+You need three things from it: the class (`MotherBrain_Ground`, on the left above it), the method, and what it gets. The [most useful places](./the-game.md#useful-places-to-hook-in) are listed in this guide.
+
+Only look: the code belongs to Mika Mobile, so don’t copy it into your mod or put it online.
+
+</div>
+
 <div class="for-beginners">
 
 You can’t open the game and write into it. Instead, your mod says: “When the game does this, also run my code.” That is called a **hook**. The files of the game stay as they are.
 
 On this page you make a mod that doubles all experience. You need three things: the right place in the game, a hook, and what it does.
 
-## 1. Find the place
+## Find the place {#_1-find-the-place}
 
 The game consists of methods, and each has a name. [ILSpy](https://github.com/icsharpcode/ILSpy/releases/latest) shows them to you.
 
@@ -49,7 +69,11 @@ You don’t have to understand all the code there. The name mostly says enough, 
 The code belongs to Mika Mobile. Don’t copy it into your mod or put it online.
 :::
 
-## 2. Write the hook
+</div>
+
+<div class="for-beginners for-middle">
+
+## Write the hook {#_2-write-the-hook}
 
 Copy the [Basic template](./first-mod.md#_1-get-the-template), and replace everything in `BasicPlugin.cs` with this:
 
@@ -127,6 +151,14 @@ public static void AfterLevelUp(object __instance)
 ```
 
 `MotherBrain_Ground` has a field `DB`, and that one has a field `gold`. You find such names in ILSpy too. `GetValue<int>()` reads the value, and `SetValue(…)` changes it. The kind has to be right: for a `float`, write `GetValue<float>()`.
+
+<div class="for-middle for-advanced">
+
+## Hooks that wait {#coroutines}
+
+If ILSpy shows a method as `IEnumerator`, the game runs it in pieces over some time. A `postfix` on it runs when it **starts**, not when it is done. Look for a method that it calls at the end, and hook into that one.
+
+</div>
 
 ## When it doesn’t work
 

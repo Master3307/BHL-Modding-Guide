@@ -18,7 +18,7 @@
 - [Keep your saves safe](https://bhl-modding-guide.master3307.org/saves)
 - [When something is wrong](https://bhl-modding-guide.master3307.org/help)
 
-**Make mods**, with a text for beginners and one for people who know their way around
+**Make mods**, with texts for beginners, for people in between and for people who know their way around
 
 - [Get ready](https://bhl-modding-guide.master3307.org/get-ready)
 - [Your first mod](https://bhl-modding-guide.master3307.org/first-mod)

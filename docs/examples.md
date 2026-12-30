@@ -6,7 +6,7 @@ Small pieces of code for things that many mods do. All of them were tried out in
 
 Every example belongs into this frame:
 
-<div class="for-beginners">
+<div class="for-beginners for-middle">
 
 Copy the folder `3-Window` of the [templates](./first-mod.md#_1-get-the-template), and [give it the library](./first-mod.md#library). Then replace everything in its `.cs` file with this. If you use several examples, put them below each other.
 
@@ -39,7 +39,7 @@ public class MyPlugin : BaseUnityPlugin
 }
 ```
 
-<div class="for-beginners">
+<div class="for-beginners for-middle">
 
 [What “in `Awake`” and “in your class” mean](./code-basics.md#a-whole-mod)
 
@@ -135,6 +135,29 @@ private void Update()
     gold.SetValue(gold.GetValue<int>() + 10);
 }
 ```
+
+## Add a line to the pause menu
+
+It stands between “Resume” and “Quit”, and shows how much gold the hero has.
+
+```csharp
+// in Awake
+log = Logger; // a static method can’t use Logger directly
+Library.AddPauseEntry(Guid, "gold", "Count my gold", CountGold);
+```
+
+```csharp
+// in your class
+private static ManualLogSource log;
+
+private static void CountGold()
+{
+    var database = FindObjectOfType(AccessTools.TypeByName("Database"));
+    log.LogInfo("You have " + Traverse.Create(database).Field("gold").GetValue<int>() + " gold");
+}
+```
+
+The answer is in the log. Most mods open [a window](./windows-and-settings.md#windows) here. There are also [buttons for other screens](./library.md#buttons-on-the-game-s-screens). This needs version 1.1 of the library.
 
 ## Let people say something
 

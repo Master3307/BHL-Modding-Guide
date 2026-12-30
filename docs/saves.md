@@ -20,7 +20,7 @@ Copy this file to a safe place:
 ~/.local/share/Steam/steamapps/compatdata/1122490/pfx/user.reg
 ```
 
-<div class="for-beginners">
+<div class="for-beginners for-middle">
 
 `~` is your own folder. `.local` is hidden: press <kbd>Ctrl</kbd> + <kbd>H</kbd> in your file manager to see it. On a Steam Deck, switch to desktop mode first. If the game is on another disk or SD card, look for `steamapps` there.
 
@@ -35,6 +35,21 @@ Quit the game first.
 - **Linux and Steam Deck:** put your copy back in the same place.
 
 This brings back all characters as they were. What you played since then is lost.
+
+## Save a character as a file
+
+With [Save Sharing](https://github.com/Master3307/BHL-Save-Sharing), you do it inside the game: click the gear beside your character, then the paper with the green arrow.
+
+<img src="./pictures/share.webp" alt="A character with the buttons Copy as text and Save as file" width="1280" height="720">
+
+- **Save as file** puts the character into the folder `BepInEx/characters`. **Open folder** shows it.
+- **Copy as text** copies it, so you can paste it into a chat.
+
+To get one back, or to add one from a friend, click the button with the arrow between **New** and **Quit**. Then click **Paste** for a text, or put the file into the folder. It becomes a new character and never replaces one of yours. Somebody else’s character is checked first, so a broken one can’t get into your game.
+
+::: warning The game keeps 20 characters
+It doesn’t tell you when there is no place left: a new or copied character is then simply not saved. Delete one that you don’t need before you make the next. Save Sharing shows how many you have.
+:::
 
 ## Copies from the Save Editor
 

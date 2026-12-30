@@ -37,6 +37,51 @@ There is no hot reload. The game has to be closed while you copy, and started ag
 
 </div>
 
+<div class="for-middle">
+
+You take a finished small mod, build it, and change it. It makes the hero walk faster. You need [the programs](./get-ready.md) for it.
+
+## Build the template {#build-template}
+
+1. Download [the guide from GitHub](https://github.com/Master3307/BHL-Modding-Guide) with **Code → Download ZIP**, or clone it.
+2. Copy the folder `templates/1-Basic` to a place of your own and rename it, for example to `FastWalking`.
+3. Open a terminal in it and build:
+
+   ```sh
+   dotnet build -c Release
+   ```
+
+4. Quit the game. Copy `bin/Release/net35/BasicTemplate.dll` into `BepInEx/plugins` in the game folder. Only this file, not what lies beside it.
+5. Start the game and go into a level. The hero is faster, and the mod is in the list behind <kbd>F1</kbd>.
+
+If the build fails, look at [When building fails](./testing.md#when-building-fails).
+
+## Change it {#change-template}
+
+The code is in `BasicPlugin.cs`. This line makes the setting:
+
+```csharp
+speed = Config.Bind("Walking", "Speed", 1.3f, new ConfigDescription("How fast you walk. 1 is normal.", new AcceptableValueRange<float>(1, 3)));
+```
+
+In order: heading, name, value at the start, description, and the least and most. Change the `3` to `5`, build, copy the file again and start the game. The slider now goes up to 5.
+
+The game only loads mods when it starts, so it is always the same round: **change, build, quit, copy, start.** You can let the build do the copying. Put this into the `.csproj`, before the last line:
+
+```xml
+<Target Name="Install" AfterTargets="Build" Condition="'$(GamePath)' != ''">
+  <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GamePath)/BepInEx/plugins" />
+</Target>
+```
+
+Then build with `dotnet build -c Release -p:GamePath="<game folder>"`.
+
+::: tip A new start value does nothing?
+`1.3f` only counts until the settings file exists. Delete the file of your mod in `BepInEx/config`, and it counts again.
+:::
+
+</div>
+
 <div class="for-beginners">
 
 At the end of this page, your hero walks faster, and you have made a mod. You don’t have to write code for it, only change a number.
@@ -104,7 +149,11 @@ This is how all modding works: **change, save, build, copy, start.**
 The game remembers a setting once it has been there. The number in the code only counts for players who have never started the mod. Change it in the mod manager, or delete the file of your mod in `BepInEx/config`.
 :::
 
-## 6. Make it yours
+</div>
+
+<div class="for-beginners for-middle">
+
+## Make it yours
 
 Now give the mod its own name. Do this before you share it.
 

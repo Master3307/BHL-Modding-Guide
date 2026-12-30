@@ -28,7 +28,7 @@ You don’t need to know anything about computers for this.
 
 ## Make mods {#make}
 
-You don’t have to be able to program. Do you know your way around already? Choose **Advanced**, and the pages come to the point.
+You don’t have to be able to program. At the top of a page you choose how much it explains: **Beginner** takes you by the hand, **Medium** leaves out the clicks, and **Advanced** comes to the point.
 
 <Level />
 

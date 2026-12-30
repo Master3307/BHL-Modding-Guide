@@ -20,7 +20,7 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#efdcb0', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#12100d', media: '(prefers-color-scheme: dark)' }],
     // before anything is drawn, so that the text for beginners doesn't flash up for others
-    ['script', {}, `try{localStorage.getItem('level')==='advanced'&&document.documentElement.classList.add('advanced')}catch{}`],
+    ['script', {}, `try{const l=localStorage.getItem('level');/^(middle|advanced)$/.test(l)&&document.documentElement.classList.add(l)}catch{}`],
     // Chats only show the picture large if they know its size, or are told so in Twitter's way.
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: name }],

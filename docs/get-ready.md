@@ -16,6 +16,30 @@ You reference no file of the game. Templates find its types by name, so your rep
 
 </div>
 
+<div class="for-middle">
+
+You need three things. None of them costs anything, and you set them up only once.
+
+1. **The game with mods.** Use the [installer](./install.md). It brings BepInEx, which loads the mods, and also the library and the mod manager.
+2. **The [.NET SDK](https://dotnet.microsoft.com/download).** It turns your code into a mod. Take the SDK and not the “Runtime”. On Linux it is mostly in the package manager, see [this list](https://learn.microsoft.com/dotnet/core/install/linux). Check it with `dotnet --version` in a new terminal.
+3. **An editor.** [Visual Studio Code](https://code.visualstudio.com) is enough. Its C# extension marks mistakes while you write.
+
+Later you also want [ILSpy](https://github.com/icsharpcode/ILSpy/releases/latest), which shows [how the game works inside](./change-the-game.md).
+
+**The game folder:** in Steam, right-click the game and choose **Manage → Browse local files**.
+
+| In it | |
+| :--- | :--- |
+| `BepInEx/plugins` | The mods, one `.dll` each. Yours goes here too. |
+| `BepInEx/config` | A settings file for each mod |
+| `BepInEx/LogOutput.log` | What the mods did and what went wrong. New with each start. |
+
+On Windows, turn on **File name extensions** in the menu **View** of a folder, or you can’t tell `mod.dll` from `mod.json`.
+
+Now go on with [your first mod](./first-mod.md).
+
+</div>
+
 <div class="for-beginners">
 
 You need a few free programs to make a mod. This page sets them up one after the other. You only do this once, and you don’t have to know anything yet.
