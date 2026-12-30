@@ -84,6 +84,12 @@ A skill only does something while it is in one of your places. That matters most
 
 From version 1.2.1, the editor puts a new skill into the first free place by itself. If no place is free, open your inventory, then **Skills** or **Passive**, and choose it there.
 
+### Learned the wrong skill?
+
+You can leave it. Trainers take gold for a skill, not points: your points go into attributes, and a trainer only looks at whether those are high enough. Just learn the skill you wanted in the editor.
+
+If you remove a skill, you don’t get the gold back, and its trainer offers it to you again. You can change **Gold**, the attributes and **Attribute points** yourself in **Hero**.
+
 ## Copies from the Save Editor
 
 The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) makes a copy of a character each time before it changes something. To go back, click the gear beside your character, then the pencil, and open **Copies**.
