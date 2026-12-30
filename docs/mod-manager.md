@@ -37,6 +37,8 @@ The tab **Menus** has a button for each mod with a menu. <kbd>F2</kbd> opens it 
 
 With the [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) mod, you also get to the menus and settings from the pause menu in the middle of a level.
 
+<img src="./pictures/pause.webp" alt="The pause menu with Resume, Options, Mod Menus, Mod Settings and Quit" width="1280" height="720">
+
 ## Update
 
 When you open the manager, it looks for new versions. If there is one, the mod says **Update available**. Click **Update** there, or **Update all** at the bottom. Nothing is installed until you do.
