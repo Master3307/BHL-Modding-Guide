@@ -2,6 +2,8 @@
 
 These are the mods we know of. In the game, **Get mods** always has the [newest list](https://github.com/Master3307/BHL-Mod-List), also with mods from other people.
 
+Is there a mod you miss? [Request it here](https://github.com/Master3307/BHL-Mod-List/issues/new?template=03-request-a-mod.yml). You need a free GitHub account.
+
 ## See and wear more
 
 | Mod | What it does |
