@@ -45,6 +45,10 @@ When you open the manager, it looks for new versions. If there is one, the mod s
 
 To check again later, click **Look for updates** at the bottom. A very new version can take a few minutes to show up.
 
+::: tip “Library was not updated: The file could not be written”
+Your disk is fine. Mod managers before 1.3.1 couldn’t update the Library right after other mods had changed. Update the Mod Manager first and start the game again. Then update the Library.
+:::
+
 ## See what is new
 
 Click **Changelog** on the page of a mod. It shows what was new in each version, with the newest at the top, and marks the one you have. In **Get mods**, you can read it before you install a mod.
