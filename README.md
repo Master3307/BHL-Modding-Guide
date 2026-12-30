@@ -1,19 +1,33 @@
 <h1 align="center">BHL Modding Guide</h1>
 
-<p align="center">Make your own mods for <a href="https://store.steampowered.com/app/1122490">Battleheart Legacy</a>, with four templates to start from.</p>
+<p align="center">Play <a href="https://store.steampowered.com/app/1122490">Battleheart Legacy</a> with mods, or make your own.</p>
+
+<h3 align="center"><a href="https://bhl-modding-guide.master3307.org">Read the guide</a></h3>
 
 <p align="center">
-  <img src="screenshots/window.png" alt="A mod's window that looks like the game's own inventory" width="600">
+  <a href="https://bhl-modding-guide.master3307.org"><img src="docs/pictures/manager.webp" alt="The mod manager inside the game" width="600"></a>
 </p>
 
 <h2>📖・Guide</h2>
 
-1. [Getting started](docs/1-getting-started.md): your first mod in the game
-2. [How the game works](docs/2-the-game.md): where items, levels and stats are
-3. [The library](docs/3-the-library.md): add and change things without breaking other mods
-4. [Windows and settings](docs/4-windows-and-settings.md): menus that look native
-5. [Testing](docs/5-testing.md): without risking your saves
-6. [Publishing](docs/6-publishing.md): icon, details, updates and mod managers
+**Play with mods**
+
+- [Install mods](https://bhl-modding-guide.master3307.org/install)
+- [Use the mod manager](https://bhl-modding-guide.master3307.org/mod-manager)
+- [All mods](https://bhl-modding-guide.master3307.org/mods)
+- [Keep your saves safe](https://bhl-modding-guide.master3307.org/saves)
+- [When something is wrong](https://bhl-modding-guide.master3307.org/help)
+
+**Make mods**
+
+- [Your first mod](https://bhl-modding-guide.master3307.org/first-mod)
+- [Templates](https://bhl-modding-guide.master3307.org/templates)
+- [How the game works](https://bhl-modding-guide.master3307.org/the-game)
+- [The library](https://bhl-modding-guide.master3307.org/library)
+- [Windows and settings](https://bhl-modding-guide.master3307.org/windows-and-settings)
+- [Test your mod](https://bhl-modding-guide.master3307.org/testing)
+- [Publish your mod](https://bhl-modding-guide.master3307.org/publishing)
+- [Words explained](https://bhl-modding-guide.master3307.org/words)
 
 <h2>🧩・Templates</h2>
 
@@ -28,7 +42,7 @@ Copy a folder, rename it, and change what is in it. Each one works as it is.
 
 | The Lucky Coin from the item template | The Old Road from the place template |
 | :---: | :---: |
-| <img src="screenshots/item.png" alt="The Lucky Coin worn as a trinket in the inventory" width="400"> | <img src="screenshots/place.png" alt="Old Road listed under Eston on the map" width="400"> |
+| <img src="docs/pictures/item.webp" alt="The Lucky Coin worn as a trinket in the inventory" width="400"> | <img src="docs/pictures/place.webp" alt="Old Road listed under Eston on the map" width="400"> |
 
 <h2>⚙️・How it fits together</h2>
 
@@ -36,6 +50,10 @@ Copy a folder, rename it, and change what is in it. Each one works as it is.
 - **[BHL Library](https://github.com/Master3307/BHL-Library)** is the shared engine. Mods hand it what they want to add or change, and it takes care that they don't get in each other's way.
 - **[BHL Mod Manager](https://github.com/Master3307/BHL-Mod-Manager)** shows, installs and updates mods inside the game, and tells the player about clashes.
 - **[BHL Mod List](https://github.com/Master3307/BHL-Mod-List)** has every mod, and the manager shows it in the game. Yours can be on it too.
+
+<h2>🔨・Change the guide</h2>
+
+The pages are the Markdown files in `docs`. With [Node.js](https://nodejs.org) installed, `npm install` and `npm run dev` show the site on your computer. Everything on `master` goes online by itself.
 
 <h2>❕・Credits</h2>
 

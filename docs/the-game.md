@@ -1,6 +1,6 @@
 # How the game works
 
-To read the game's code, open `BHLegacy_Data/Managed/Assembly-UnityScript.dll` with [ILSpy](https://github.com/icsharpcode/ILSpy). Keep what you find there to yourself: the code belongs to Mika Mobile, so don't put it into your repository.
+Everything a mod can change is somewhere in the game’s code. To read it, open `BHLegacy_Data/Managed/Assembly-UnityScript.dll` with [ILSpy](https://github.com/icsharpcode/ILSpy). Keep what you find there to yourself: the code belongs to Mika Mobile, so don’t put it into your repository.
 
 ## The important classes
 
@@ -13,6 +13,8 @@ To read the game's code, open `BHLegacy_Data/Managed/Assembly-UnityScript.dll` w
 | `Target` | Everybody in a level who can be fought or talked to |
 
 ## Useful places to hook in
+
+A hook runs your code before or after a method of the game. The [Basic template](./templates.md#basic) shows how.
 
 | Method | When it runs |
 | :--- | :--- |
@@ -60,4 +62,4 @@ Some levels to use for places of your own:
 
 ## Saves
 
-A save is one line of text, in the Windows registry (on Linux in Proton's `user.reg`). The game counts items, heads and places by their position. **Never make these lists longer yourself:** the game can't load such a save without your mod. The [library](3-the-library.md) takes care of this.
+A save is one line of text, in the Windows registry (on Linux in Proton’s `user.reg`). The game counts items, heads and places by their position. **Never make these lists longer yourself:** the game can’t load such a save without your mod. The [library](./library.md) takes care of this.

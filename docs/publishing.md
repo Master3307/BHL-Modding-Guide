@@ -1,4 +1,4 @@
-# Publishing
+# Publish your mod
 
 ## Describe your mod
 
@@ -21,13 +21,13 @@ Put `mod.json` and `icon.png` next to your `.csproj`. The templates already buil
 }
 ```
 
-<img src="../screenshots/manager.png" alt="A mod with its icon and details in the mod manager" width="600">
+<img src="./pictures/manager.webp" alt="A mod with its icon and details in the mod manager" width="1280" height="720">
 
 - **Icon:** square, 256 × 256 pixels, PNG. Without one, the manager shows the first letter.
-- **`needs`:** what your mod doesn't start without. Write `[BepInDependency("guid")]` in your code too, that is what counts. The manager installs these mods along with yours.
+- **`needs`:** what your mod doesn’t start without. Write `[BepInDependency("guid")]` in your code too, that is what counts. The manager installs these mods along with yours.
 - **`worksWith`:** what goes well with it. In your code, use `BepInDependency.DependencyFlags.SoftDependency`, and look with `Chainloader.PluginInfos.ContainsKey("guid")` whether it is there.
 
-<img src="../screenshots/needs.png" alt="The mods that a mod needs and goes well with" width="600">
+<img src="./pictures/needs.webp" alt="The mods that a mod needs and goes well with" width="1280" height="720">
 
 ## Release on GitHub
 
@@ -43,7 +43,7 @@ The [mod list](https://github.com/Master3307/BHL-Mod-List) has every mod for the
 
 ## What the manager refuses
 
-Before it installs a mod, the manager looks at what the file could do. Mods that can start programs, call Windows directly, change the registry or load hidden code are refused. So don't use `Process`, `DllImport`, `Microsoft.Win32` or `Assembly.Load`, and don't obfuscate your code. Using the internet or files is allowed, but the player sees it.
+Before it installs a mod, the manager looks at what the file could do. Mods that can start programs, call Windows directly, change the registry or load hidden code are refused. So don’t use `Process`, `DllImport`, `Microsoft.Win32` or `Assembly.Load`, and don’t obfuscate your code. Using the internet or files is allowed, but the player sees it.
 
 This finds the usual tricks and not everything. Publish your source code, so that others can check it.
 
@@ -59,4 +59,4 @@ This finds the usual tricks and not everything. Publish your source code, so tha
 
 - Files or code from the game. Load them while the game runs, as the library does.
 - Pictures or models from other games
-- Other people's mods without asking
+- Other people’s mods without asking

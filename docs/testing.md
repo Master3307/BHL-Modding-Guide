@@ -1,11 +1,8 @@
-# Testing
+# Test your mod
 
 ## Save your saves first
 
-- **Windows:** export the registry key `HKEY_CURRENT_USER\Software\Mika Mobile, Inc.\BHLegacy` with `regedit`.
-- **Linux and Steam Deck:** copy `steamapps/compatdata/1122490/pfx/user.reg` while the game is closed.
-
-Then make a new character for testing.
+[Make a copy of them](./saves.md#make-a-copy), then make a new character for testing.
 
 ## Look into the log
 
@@ -24,8 +21,8 @@ Then make a new character for testing.
 
 | What you see | Why |
 | :--- | :--- |
-| Your mod isn't in the log | It is not in `BepInEx/plugins`, or BepInEx is the 64-bit version |
+| Your mod isn’t in the log | It is not in `BepInEx/plugins`, or BepInEx is the 64-bit version |
 | `Could not load ... missing dependencies` | The library is missing |
-| `Undefined target method` | The method's name is wrong, or it exists more than once |
+| `Undefined target method` | The method’s name is wrong, or it exists more than once |
 | A picture turns white | It needs `HideFlags.DontUnloadUnusedAsset` |
 | A stat grows without end | You add to it in `Update`. Hook `calculateDerivedStats` instead. |

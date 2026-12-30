@@ -28,7 +28,7 @@ public class ItemPlugin : BaseUnityPlugin
         harmony.Patch(AccessTools.Method("Database:randomizeMerchant"), postfix: new HarmonyMethod(typeof(ItemPlugin), nameof(AfterStock)));
     }
 
-    // The names of all bonuses are in docs/2-the-game.md.
+    // The names of all bonuses are in docs/the-game.md.
     private static void Bonus(Traverse mods, string name, float power)
     {
         var type = mods.GetValueType().GetElementType();

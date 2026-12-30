@@ -2,7 +2,11 @@
 
 ## Settings
 
-Everything you make with `Config.Bind` appears in the mod manager, with the right control for it:
+You don’t have to draw anything for settings. Everything you make with `Config.Bind` appears in the mod manager, with the right control for it:
+
+```csharp
+speed = Config.Bind("Walking", "Speed", 1.3f, new ConfigDescription("How fast you walk. 1 is normal.", new AcceptableValueRange<float>(1, 3)));
+```
 
 | Type | Control |
 | :--- | :--- |
@@ -14,13 +18,13 @@ Everything you make with `Config.Bind` appears in the mod manager, with the righ
 
 The section is the heading, and the description is what the player reads when they point at it. Read `.Value` when you need it instead of keeping a copy, then a change counts at once.
 
-<img src="../screenshots/settings.png" alt="The settings of a mod inside the game" width="600">
+<img src="./pictures/settings.webp" alt="The settings of a mod inside the game" width="1280" height="720">
 
 ## Windows
 
-Make a class from `Panel`, and open it with `Panel.Toggle<YourWindow>()`. The library draws the wood, the paper and the letters out of the game's own pictures, stops the game while the window is open, and closes any other mod's window. The [window template](../templates/3-Window) has one of everything:
+Make a class from `Panel`, and open it with `Panel.Toggle<YourWindow>()`. The library draws the wood, the paper and the letters out of the game’s own pictures, stops the game while the window is open, and closes any other mod’s window. The [window template](https://github.com/Master3307/BHL-Modding-Guide/tree/master/templates/3-Window) has one of everything:
 
-<img src="../screenshots/window.png" alt="The window from the template" width="600">
+<img src="./pictures/window.webp" alt="The window from the template" width="1280" height="720">
 
 | Call | What it draws |
 | :--- | :--- |
@@ -30,10 +34,10 @@ Make a class from `Panel`, and open it with `Panel.Toggle<YourWindow>()`. The li
 | `Arrows(place)` | An arrow at each end, `-1` or `1` when one is pressed |
 | `Slider(place, name, now, least, most, step, text)` | A slider, gives back the new value |
 | `Rows(place, count, height, ref scroll, draw)` | A list that scrolls |
-| `Write(place, text, size, colour, anchor, wrap)` | Text in the game's font. `Ink` is the colour for the paper. |
+| `Write(place, text, size, colour, anchor, wrap)` | Text in the game’s font. `Ink` is the colour for the paper. |
 | `Fill(place, colour)` | A plain area |
 
-If you draw something outside of a window, write `GUI.color = Panel.Light(brain);` before it. It then gets dark together with the game when a screen fades. `brain` is the game's `MotherBrain_…` object of that screen.
+If you draw something outside of a window, write `GUI.color = Panel.Light(brain);` before it. It then gets dark together with the game when a screen fades. `brain` is the game’s `MotherBrain_…` object of that screen.
 
 The window is always 720 high. Use `Width` for the rest, it depends on the screen.
 

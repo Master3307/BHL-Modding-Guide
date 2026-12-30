@@ -15,7 +15,7 @@ public class PlacePlugin : BaseUnityPlugin
         Library.AddPlace(Guid, "old-road", "Eston", place =>
         {
             place.Field("Name").SetValue("Old Road");
-            place.Field("levelName").SetValue("random_road"); // other levels are in docs/2-the-game.md
+            place.Field("levelName").SetValue("random_road"); // other levels are in docs/the-game.md
             place.Field("doorName").SetValue("Exit_Main"); // where the hero comes in
             place.Field("level").SetValue(3); // how strong the enemies are, also shown on the map
             place.Field("random").SetValue(false);

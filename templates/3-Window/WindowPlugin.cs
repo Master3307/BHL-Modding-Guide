@@ -13,7 +13,7 @@ public class WindowPlugin : BaseUnityPlugin
 
     private void Awake()
     {
-        key = Config.Bind("General", "Key", KeyCode.F4, "Opens and closes the window.");
+        key = Config.Bind("General", "Key", KeyCode.F10, "Opens and closes the window.");
     }
 
     private void Update()

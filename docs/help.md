@@ -1,0 +1,47 @@
+# When something is wrong
+
+Try this first: quit the game, start it again, and open the mod manager with <kbd>F1</kbd>. If a mod has a problem, it is red there and says why.
+
+## There is no puzzle piece
+
+The loader didn’t start.
+
+- **After an update of the game or of Steam:** run the installer once more. Your settings stay.
+- **On Linux and Steam Deck:** choose the installer for Linux, not the one for Windows.
+- **Installed by hand:** `winhttp.dll` has to be beside `BHLegacy.exe`, and BepInEx has to be the 32-bit version (`win_x86`).
+
+Is there a file `BepInEx/LogOutput.log` in the game folder? If not, BepInEx isn’t running.
+
+## A mod is missing or does nothing
+
+- Mods are only loaded when the game starts. Start it again after you install one.
+- Look in **My mods** whether it is turned off.
+- “Lacks something it needs”: click **Get what’s missing**.
+- Some mods only work in a certain place. The Enemy Spawner needs a level, and the Save Editor needs the map or the list of characters.
+
+## The game crashes or behaves strangely
+
+Find out which mod it is:
+
+1. Turn off half of your mods and start the game again.
+2. Is the problem gone? Then it is one of those you turned off. If not, it is one of the others.
+3. Go on with that half until only one mod is left.
+
+## “GitHub wants a break”
+
+GitHub only answers a certain number of questions per hour. Wait an hour and try again.
+
+## A key opens two windows
+
+Two mods use the same key. Change it in the settings of one of them.
+
+## Tell the people who made the mod
+
+Click **Website** in the mod manager, then **Issues** on that page. Write down:
+
+- what you did, and what happened
+- what you expected instead
+- whether you are on Windows, Linux or a Steam Deck
+- the text from `BepInEx/LogOutput.log`, right after it happened
+
+You don’t know which mod it is? Then ask on [Discord](https://discord.gg/px86PYjcyB).

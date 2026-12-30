@@ -1,0 +1,46 @@
+# All mods
+
+These are the mods we know of. In the game, **Get mods** always has the [newest list](https://github.com/Master3307/BHL-Mod-List), also with mods from other people.
+
+## See and wear more
+
+| Mod | What it does |
+| :--- | :--- |
+| [NPC Outfits](https://github.com/Master3307/BHL-NPC-Outfits) | Wear what other people in the game wear, such as the blacksmith’s apron or the king’s crown |
+| [Hair Colors](https://github.com/Master3307/BHL-Hair-Colors) | More hairstyles, beards and hair colours |
+| [Armor Colors](https://github.com/Master3307/BHL-Armor-Colors) | Dye the armor you wear |
+| [Small Talk](https://github.com/Master3307/BHL-Small-Talk) | People say something about your clothes |
+
+## Make the game easier to use
+
+| Mod | What it does |
+| :--- | :--- |
+| [Mod Manager](https://github.com/Master3307/BHL-Mod-Manager) | Get, update and set up mods inside the game |
+| [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) | Options and mod settings in the pause menu |
+| [Scrolling](https://github.com/Master3307/BHL-Scrolling) | Use the mouse wheel in your inventory and other lists |
+| [Drops and Shops](https://github.com/Master3307/BHL-Drops-And-Shops) | Shops have every item, and enemies drop more |
+| [Quest Places](https://github.com/Master3307/BHL-Quest-Places) | Play places again that vanish after their quest |
+
+## Try things out
+
+| Mod | What it does |
+| :--- | :--- |
+| [Cheat Menu](https://github.com/Master3307/BHL-Cheat-Menu) | Gold, levels, skills, and switches such as “cannot be hurt” |
+| [Item Spawner](https://github.com/Master3307/BHL-Item-Spawner) | Click an item, and you have it |
+| [Enemy Spawner](https://github.com/Master3307/BHL-Enemy-Spawner) | Fight any enemy or boss you like |
+| [Creative World](https://github.com/Master3307/BHL-Creative-World) | An empty meadow to play around in, on the map under Eston |
+| [Save Editor](https://github.com/Master3307/BHL-Save-Editor) | Change quests, skills and more in your save |
+
+Many mods also need the [Library](https://github.com/Master3307/BHL-Library). It does nothing you can see. The mod manager installs it by itself.
+
+## Which key opens what
+
+| Key | Opens |
+| :---: | :--- |
+| <kbd>F1</kbd> | Mod Manager |
+| <kbd>F4</kbd> | Save Editor, on the map or beside your characters |
+| <kbd>F8</kbd> | Item Spawner |
+| <kbd>F9</kbd> | Enemy Spawner, inside a level |
+| <kbd>F11</kbd> | Cheat Menu |
+
+You can change each key in the settings of its mod.
