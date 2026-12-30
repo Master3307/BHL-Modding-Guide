@@ -62,6 +62,8 @@ The game doesn’t save these. It works them out from your attributes, skills an
 3. Click the arrows, or click a number and type another one.
 4. Click **Save changes**.
 
+Skills that strike with your weapon, such as Divine Hammer, use **Crit** and **Crit Effect**. The stats for spells don’t change them.
+
 It stays with this character. It stops counting if you remove the Save Editor, and counts again when you install it again.
 
 ## Learn a skill early
