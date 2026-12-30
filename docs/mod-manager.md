@@ -45,6 +45,14 @@ When you open the manager, it looks for new versions. If there is one, the mod s
 
 To check again later, click **Look for updates** at the bottom. A very new version can take a few minutes to show up.
 
+## See what is new
+
+Click **Changelog** on the page of a mod. It shows what was new in each version, with the newest at the top, and marks the one you have. In **Get mods**, you can read it before you install a mod.
+
+<img src="./pictures/changelog.webp" alt="What was new in each version of a mod, with the installed one marked" width="1280" height="720">
+
+This needs Mod Manager 1.3.0 or newer, and a connection to the internet.
+
 ## Turn off or remove
 
 - **Turn off** keeps the mod and its settings for later.

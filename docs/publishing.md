@@ -304,6 +304,30 @@ If there is no update, look at this:
 
 </div>
 
+## Write what is new
+
+Players read the text of your releases in the game: the mod manager has a button **Changelog** with all your versions, also the old ones. So write each text for players. Say what they notice, not what you changed in the code.
+
+```md
+## New
+- The coin glows in the dark
+
+## Fixed
+- The coin no longer falls through the floor
+```
+
+You can use Markdown, the signs that GitHub uses for formatting. The game has only one font without bold, so not everything looks the same there:
+
+| You write | Players see in the game |
+| --- | --- |
+| Headings, lists, numbers, checkboxes, quotes, code | The same, each with its own look |
+| Bold, italic, links | The plain text |
+| Tables | One line for each row |
+| Crossed out text | “crossed out:” in front of it |
+| Pictures and emojis | Nothing |
+| Accents, such as é | The letter without the accent |
+| Other alphabets, such as Cyrillic | Question marks |
+
 ## Get on the list
 
 The [mod list](https://github.com/Master3307/BHL-Mod-List) has every mod for the game. Mods on it are in the tab **Get mods** of the mod manager, where players install them with one click.
