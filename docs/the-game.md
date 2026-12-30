@@ -1,6 +1,23 @@
 # How the game works
 
-Everything a mod can change is somewhere in the game’s code. To read it, open `BHLegacy_Data/Managed/Assembly-UnityScript.dll` with [ILSpy](https://github.com/icsharpcode/ILSpy). Keep what you find there to yourself: the code belongs to Mika Mobile, so don’t put it into your repository.
+<div class="for-advanced">
+
+All logic is in `BHLegacy_Data/Managed/Assembly-UnityScript.dll`. The code belongs to Mika Mobile, so don’t put decompiled parts into your repository.
+
+</div>
+
+<div class="for-beginners">
+
+This page is for looking things up. You don’t have to read all of it: come back when you want to change something and need its name.
+
+- A **class** is a part of the game’s code, such as everything about the character.
+- A **method** is something the game does, such as “level up”. You can [run your own code](./change-the-game.md) before or after it.
+- A **field** is a value the game keeps, such as your gold. You can [read and change it](./change-the-game.md#get-at-everything-else).
+
+A name like `Database:save` means: the method `save` in the class `Database`. What isn’t here, you [find with ILSpy](./change-the-game.md#_1-find-the-place).
+
+</div>
+
 
 ## The important classes
 
@@ -14,7 +31,7 @@ Everything a mod can change is somewhere in the game’s code. To read it, open 
 
 ## Useful places to hook in
 
-A hook runs your code before or after a method of the game. The [Basic template](./templates.md#basic) shows how.
+How to use them is in [Change what the game does](./change-the-game.md).
 
 | Method | When it runs |
 | :--- | :--- |
@@ -23,11 +40,20 @@ A hook runs your code before or after a method of the game. The [Basic template]
 | `Database:randomizeMerchant` | After a shop has got new goods |
 | `Database:save`, `Database:load` | With the number of the character. 0 is the blank one for new games. |
 | `MotherBrain_Ground:loadEnvironment` | A level is there, but not yet the hero |
+| `MotherBrain_Ground:gainXP`, `gainGold` | The hero gets experience or gold |
+| `MotherBrain_Ground:levelUp` | The hero has a new level |
 | `Target:takeDamage` | Somebody is hit |
 
 ## Items
 
 `Database.items` is the list of all items. How many you own is in the item itself.
+
+<div class="for-beginners">
+
+You set these fields when you [change](./examples.md#change-an-item) or [add](./examples.md#add-a-weapon) an item, for example `item.Field("armor").SetValue(12);`. `armor`, `weaponPower` and `quantity` are whole numbers.
+
+</div>
+
 
 | Field | Meaning |
 | :--- | :--- |

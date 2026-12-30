@@ -19,6 +19,8 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/icon.png' }],
     ['meta', { name: 'theme-color', content: '#efdcb0', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#12100d', media: '(prefers-color-scheme: dark)' }],
+    // before anything is drawn, so that the text for beginners doesn't flash up for others
+    ['script', {}, `try{localStorage.getItem('level')==='advanced'&&document.documentElement.classList.add('advanced')}catch{}`],
     // Chats only show the picture large if they know its size, or are told so in Twitter's way.
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: name }],
@@ -42,7 +44,8 @@ export default defineConfig({
     docFooter: { prev: 'Before', next: 'Next' },
     notFound: { title: 'This page doesn’t exist', quote: 'The link may be old, or there is a typo in it.', linkText: 'Go to the start', linkLabel: 'Go to the start' },
   },
-  transformPageData(page) {
+  transformPageData(page, { siteConfig }) {
+    page.frontmatter.levels = readFileSync(resolve(siteConfig.srcDir, page.filePath), 'utf8').includes('<div class="for-');
     const entry = pages.find(({ link }) => `${link.slice(1)}.md` === page.relativePath);
     if (entry) page.description = entry.about;
   },
@@ -60,7 +63,10 @@ export default defineConfig({
   buildEnd({ srcDir, outDir }) {
     const texts = pages.map(({ link }) => {
       const file = `${resolve(srcDir, link.slice(1))}.md`;
-      return readFileSync(file, 'utf8').replace(/^<<< (\S+)$/gm, (_, code) => `\`\`\`cs\n${readFileSync(resolve(dirname(file), code), 'utf8').trim()}\n\`\`\``);
+      return readFileSync(file, 'utf8')
+        .replace(/^<div class="for-(\w+)">$/gm, '*[for $1]*')
+        .replace(/^<\/div>$/gm, '*[for everybody]*')
+        .replace(/^<<< (\S+)$/gm, (_, code) => `\`\`\`cs\n${readFileSync(resolve(dirname(file), code), 'utf8').trim()}\n\`\`\``);
     });
     mkdirSync(outDir, { recursive: true });
     pages.forEach(({ link }, index) => writeFileSync(`${outDir}${link}.md`, texts[index]));

@@ -4,6 +4,14 @@
 
 Why? If two mods add an item on their own, they use the same place in the game’s list, and one of them breaks saves. With the library, everything has a name made of the mod’s GUID and an id, and that name is also what is in the save.
 
+<div class="for-beginners">
+
+The [templates](./templates.md) already have all this in them, and the [examples](./examples.md) show most of these calls in use.
+
+</div>
+
+Your class says that it needs the library:
+
 ```csharp
 [BepInPlugin(Guid, "My Mod", "1.0.0")]
 [BepInDependency(Library.Guid)] // the game loads the library first
@@ -24,6 +32,8 @@ BepInEx calls the method `Awake` of your mod once, when the game starts. Call th
 | `Library.ItemNumber(Guid, id)` | Where your item is in the game’s list. Also `HeadNumber` and `PlaceNumber`. |
 | `Library.Report(Guid, text)` | Tells the player about a problem with your mod |
 
+In all of them, `Guid` is the GUID of your mod, and `id` is a name you choose for the thing, such as `"lucky-coin"`.
+
 `change` is your code that sets what is different. It gets the entry as a `Traverse`, which finds fields by their name:
 
 ```csharp
@@ -37,6 +47,8 @@ Library.ChangeItem(Guid, "Wizard's Robe", item => item.Field("armor").SetValue(1
 ```csharp
 Library.AddFile(Guid, "Icons/smith", () => Repaint((Texture2D)Resources.Load("Icons/smith")));
 ```
+
+`Repaint` stands for your own method, which gives back the new picture. A whole example with a picture of your own is in [Replace a picture](./examples.md#replace-a-picture).
 
 This works for everything the game loads by its path, such as icons, portraits, and the models of people and items. What is built into a level is not loaded this way. No file of the game is changed on the disk.
 

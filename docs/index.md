@@ -28,6 +28,8 @@ You don’t need to know anything about computers for this.
 
 ## Make mods {#make}
 
-It helps if you have programmed a little before, in any language. Everything about this game is explained.
+You don’t have to be able to program. Do you know your way around already? Choose **Advanced**, and the pages come to the point.
+
+<Level />
 
 <Cards of="make" />

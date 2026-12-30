@@ -2,7 +2,14 @@
 
 Each template is a small mod that works as it is. Copy its folder, change the name, and build on it. All four are [on GitHub](https://github.com/Master3307/BHL-Modding-Guide/tree/master/templates).
 
-How to build and start one is explained in [Your first mod](./first-mod.md).
+How to build and start one is explained in [Your first mod](./first-mod.md). All but the first need [the library](./first-mod.md#library) to build.
+
+<div class="for-beginners">
+
+Don’t worry about the code on this page. You don’t have to understand all of it to use a template: the lines behind `//` say what each part does, and [Understand code](./code-basics.md) explains the signs.
+
+</div>
+
 
 ## Which one do I need?
 

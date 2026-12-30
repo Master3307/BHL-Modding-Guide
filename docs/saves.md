@@ -14,11 +14,18 @@ Quit the game first.
 
 **Linux and Steam Deck**
 
-Copy this file from your Steam folder to a safe place:
+Copy this file to a safe place:
 
 ```
-steamapps/compatdata/1122490/pfx/user.reg
+~/.local/share/Steam/steamapps/compatdata/1122490/pfx/user.reg
 ```
+
+<div class="for-beginners">
+
+`~` is your own folder. `.local` is hidden: press <kbd>Ctrl</kbd> + <kbd>H</kbd> in your file manager to see it. On a Steam Deck, switch to desktop mode first. If the game is on another disk or SD card, look for `steamapps` there.
+
+</div>
+
 
 ## Get it back
 

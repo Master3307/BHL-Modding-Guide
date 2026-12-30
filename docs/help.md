@@ -6,11 +6,11 @@ Try this first: quit the game, start it again, and open the mod manager with <kb
 
 The loader didn’t start.
 
-- **After an update of the game or of Steam:** run the installer once more. Your settings stay.
+- **After an update of the game or of Steam:** run the [installer](./install.md) once more. Your settings stay.
 - **On Linux and Steam Deck:** choose the installer for Linux, not the one for Windows.
 - **Installed by hand:** `winhttp.dll` has to be beside `BHLegacy.exe`, and BepInEx has to be the 32-bit version (`win_x86`).
 
-Is there a file `BepInEx/LogOutput.log` in the game folder? If not, BepInEx isn’t running.
+Is there a file `BepInEx/LogOutput.log` in the game folder? If not, the loader isn’t running. You get to the game folder in Steam: right-click the game and choose **Manage → Browse local files**.
 
 ## A mod is missing or does nothing
 

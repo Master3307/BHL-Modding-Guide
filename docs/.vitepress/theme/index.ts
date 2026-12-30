@@ -2,6 +2,7 @@
 import DefaultTheme from 'vitepress/theme-without-fonts';
 import type { Theme } from 'vitepress';
 import Cards from './Cards.vue';
+import Level from './Level.vue';
 import Layout from './Layout.vue';
 import './style.css';
 
@@ -10,5 +11,6 @@ export default {
   Layout,
   enhanceApp({ app }) {
     app.component('Cards', Cards);
+    app.component('Level', Level);
   },
 } satisfies Theme;

@@ -6,7 +6,18 @@ The mod manager shows players a page about each mod: its name, its picture, who 
 
 <img src="./pictures/manager.webp" alt="A mod with its icon and details in the mod manager" width="1280" height="720">
 
-Each template already has a `mod.json`, next to the `.csproj`. Open it with any text editor and put in your own words. When you build your mod, the file goes into the `.dll` by itself, so you still share only one file.
+<div class="for-beginners">
+
+Each template already has a `mod.json`, next to the `.csproj`. Open it in Visual Studio Code and put in your own words. When you build your mod, the file goes into the `.dll` by itself, so you still share only one file.
+
+</div>
+
+<div class="for-advanced">
+
+It lies next to the `.csproj` and is built into the `.dll` as a resource called `mod.json`, like `icon.png`.
+
+</div>
+
 
 ```json
 {
@@ -167,6 +178,8 @@ if (Chainloader.PluginInfos.ContainsKey("de.mrkoby07.bhl.itemspawner"))
 ```
 :::
 
+<div class="for-beginners">
+
 ## Put your code on GitHub
 
 GitHub is a website where people share code. It is free. Players download your mod there, and the mod manager looks there for new versions.
@@ -181,7 +194,25 @@ You do this once for each mod:
 4. Leave out the folders `bin`, `obj` and `lib`. The computer makes the first two by itself, and `lib` has the mods of others.
 5. Copy the address of the page, such as `https://github.com/you/lucky-coin`. Write it into your `mod.json` at `homepage` and `updates`, and upload that file again.
 
+</div>
+
 ## Release your mod
+
+<div class="for-advanced">
+
+1. Raise the version in `[BepInPlugin]` and build with `-c Release`.
+2. Make a GitHub release with the tag `v1.1.0`. Draft and pre-releases don’t count: the manager asks for `releases/latest`.
+3. Attach the bare `.dll`, one per release, always with the same file name.
+
+```sh
+gh release create v1.1.0 bin/Release/net35/LuckyCoin.dll --title "Lucky Coin 1.1.0" --notes "What is new"
+```
+
+The manager takes the version from the tag and compares it with the installed one. GitHub gives a SHA-256 for each file, and only a file that matches it is installed. If there are several `.dll` files, it takes the one with the name of the installed file. The GUID has to stay the same.
+
+</div>
+
+<div class="for-beginners">
 
 A release is a finished version that players can download. You do this for the first version and for each one after it.
 
@@ -243,6 +274,8 @@ If there is no update, look at this:
 | Your project | Public |
 | The tag of the release | A higher number than the old version, such as `v1.1.0` |
 | The release | Published, not a draft or a pre-release, with one `.dll` attached |
+
+</div>
 
 ## Get on the list
 

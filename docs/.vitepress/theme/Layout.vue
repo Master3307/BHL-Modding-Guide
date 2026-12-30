@@ -2,20 +2,18 @@
 import { useData } from 'vitepress';
 import DefaultTheme from 'vitepress/theme-without-fonts';
 import { nextTick, onMounted, provide } from 'vue';
+import { fade, useLevel } from './level';
 import PageTools from './PageTools.vue';
 
 const { isDark } = useData();
+useLevel();
 
-// Light and dark fade into each other. The page stays usable meanwhile, see ::view-transition in style.css.
-provide('toggle-appearance', () => {
-  const change = async () => {
+provide('toggle-appearance', () =>
+  fade(async () => {
     isDark.value = !isDark.value;
     await nextTick();
-  };
-  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) change();
-  // a fast second click ends the first fade, which is no error
-  else document.startViewTransition(change).ready.catch(() => {});
-});
+  }),
+);
 
 // Usually the search is only fetched on the first click. Each update of this site renames its files, so on a page
 // that was open since before, the click did nothing. Fetched right away it always works, and opens without a wait.

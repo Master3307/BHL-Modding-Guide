@@ -18,9 +18,13 @@
 - [Keep your saves safe](https://bhl-modding-guide.master3307.org/saves)
 - [When something is wrong](https://bhl-modding-guide.master3307.org/help)
 
-**Make mods**
+**Make mods**, with a text for beginners and one for people who know their way around
 
+- [Get ready](https://bhl-modding-guide.master3307.org/get-ready)
 - [Your first mod](https://bhl-modding-guide.master3307.org/first-mod)
+- [Understand code](https://bhl-modding-guide.master3307.org/code-basics)
+- [Change what the game does](https://bhl-modding-guide.master3307.org/change-the-game)
+- [Examples to copy](https://bhl-modding-guide.master3307.org/examples)
 - [Templates](https://bhl-modding-guide.master3307.org/templates)
 - [How the game works](https://bhl-modding-guide.master3307.org/the-game)
 - [The library](https://bhl-modding-guide.master3307.org/library)

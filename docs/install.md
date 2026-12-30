@@ -2,11 +2,17 @@
 
 You need the Steam version of Battleheart Legacy, on Windows, Linux or a Steam Deck. Mods don’t work on phones.
 
+<div class="for-advanced">
+
+**In short:** BepInEx 5 `win_x86` into the game folder, mods into `BepInEx/plugins`. On Linux add `WINEDLLOVERRIDES="winhttp=n,b" %command%`. [The zip with everything](https://github.com/Master3307/BHL-Mod-Manager/releases/latest) has installers that also set the override in the game’s own Proton prefix, and leave an existing BepInEx alone.
+
+</div>
+
 ## The easy way
 
 1. Quit the game.
 2. Download **Battleheart-Legacy-Mods.zip** from [this page](https://github.com/Master3307/BHL-Mod-Manager/releases/latest). It is in the list called “Assets”.
-3. Unpack the zip. Don’t start anything from inside it.
+3. Unpack the zip: right-click it and choose **Extract All** or **Extract**. Then open the new folder. It doesn’t work from inside the zip.
 4. Double-click the file for your system:
    - **Windows:** `Install (Windows).bat`
    - **Linux and Steam Deck:** `Install (Linux and Steam Deck).sh`. On a Steam Deck, switch to desktop mode first.
@@ -41,6 +47,6 @@ Mods need a loader called BepInEx. It starts together with the game and brings i
 
 ## Take everything out again
 
-Run `Remove (Windows).bat` or `Remove (Linux and Steam Deck).sh` from the same folder. If you did it by hand, delete `BepInEx`, `winhttp.dll` and `doorstop_config.ini` from the game folder.
+Run `Remove (Windows).bat` or `Remove (Linux and Steam Deck).sh` from the same folder. If you did it by hand, delete `BepInEx`, `winhttp.dll` and `doorstop_config.ini` from the game folder, and on Linux take out the launch options again.
 
 The game is then as it was before. Your saves keep working, but things from mods are gone, such as an outfit you wore.

@@ -435,6 +435,34 @@
   color: var(--vp-c-text-2);
 }
 
+/* Pages can have two texts, for beginners and for people who know their way around. Only one is there at a time. */
+:root:not(.advanced) .for-advanced,
+.advanced .for-beginners {
+  display: none;
+}
+.level {
+  display: inline-flex;
+  border: 2px solid var(--field-line);
+  border-radius: 2px;
+  background: var(--field);
+  user-select: none;
+}
+.level button {
+  height: 40px;
+  padding: 0 16px;
+  color: var(--field-ink);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+.level button:hover {
+  background: var(--field-over);
+}
+:root:not(.advanced) .level button:first-child,
+.advanced .level button:last-child {
+  background: var(--row);
+  color: #fff;
+}
+
 /* what stands above each page */
 .page-tools {
   display: flex;

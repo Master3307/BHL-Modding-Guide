@@ -15,7 +15,11 @@ export const groups = [
     id: 'make',
     title: 'Make mods',
     pages: [
+      { link: '/get-ready', title: 'Get ready', about: 'The free programs you need, one after the other.' },
       { link: '/first-mod', title: 'Your first mod', about: 'From nothing to a hero who walks faster.' },
+      { link: '/code-basics', title: 'Understand code', about: 'What the signs and words in the code mean.' },
+      { link: '/change-the-game', title: 'Change what the game does', about: 'Find a place in the game, and run your own code there.' },
+      { link: '/examples', title: 'Examples to copy', about: 'Items, keys, gold, pictures and more, ready to use.' },
       { link: '/templates', title: 'Templates', about: 'Four small mods to copy: a change, an item, a window and a place.' },
       { link: '/the-game', title: 'How the game works', about: 'Where items, levels, stats and saves are.' },
       { link: '/library', title: 'The library', about: 'Add and change things without breaking other mods.' },

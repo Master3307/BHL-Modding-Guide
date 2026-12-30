@@ -2,9 +2,10 @@
 import { useData, useRoute } from 'vitepress';
 import { computed, ref, watch } from 'vue';
 import { pages } from '../pages';
+import Level from './Level.vue';
 
 const site = 'https://bhl-modding-guide.master3307.org';
-const { page } = useData();
+const { page, frontmatter } = useData();
 const route = useRoute();
 const link = computed(() => `/${page.value.relativePath.replace(/\.md$/, '')}`);
 const entry = computed(() => pages.find((page) => page.link === link.value));
@@ -42,7 +43,8 @@ const onFocusOut = (event: FocusEvent) => {
 
 <template>
   <div v-if="entry" class="page-tools">
-    <p>{{ entry.group.title }}</p>
+    <Level v-if="frontmatter.levels" />
+    <p v-else>{{ entry.group.title }}</p>
     <div>
       <button type="button" class="field" @click="copy"><span aria-live="polite">{{ label }}</span></button>
       <details ref="menu" @focusout="onFocusOut" @keydown.esc="close">
