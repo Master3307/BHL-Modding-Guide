@@ -45,6 +45,8 @@ The GUID is the name by which the game and other mods recognise your mod. **You 
 //            GUID                      name          version
 ```
 
+In the basic template it is one line further down, at `Guid = "com.example.basic"`.
+
 - Write `com.`, then your name, a dot and the name of your mod. If you have a website, people usually start with its address backwards.
 - Use only small letters, numbers and dots.
 - No other mod may have the same one. With your name in it, that is easy.
@@ -165,17 +167,93 @@ if (Chainloader.PluginInfos.ContainsKey("de.mrkoby07.bhl.itemspawner"))
 ```
 :::
 
-## Release on GitHub
+## Put your code on GitHub
 
-1. Raise the version in `[BepInPlugin]`.
-2. Make a release with the same number as its tag, such as `v1.1.0`.
-3. Attach the `.dll` itself, **not a zip**, and always under the same file name.
+GitHub is a website where people share code. It is free. Players download your mod there, and the mod manager looks there for new versions.
 
-The mod manager finds the release through `updates` in your `mod.json`. GitHub gives every file a fingerprint, and the manager only installs a file that matches it.
+You do this once for each mod:
+
+1. [Make an account](https://github.com/signup), if you have none.
+2. [Make a new repository](https://github.com/new). That is the project of your mod. Give it a name such as `lucky-coin`, choose **Public**, turn on **Add README** and click **Create repository**.
+3. On the page of your project, click **Add file → Upload files**. Drag these files from the folder of your mod into it, then click **Commit changes**:
+   - all `.cs` files and the `.csproj`
+   - `mod.json`, `icon.png` and other pictures of your mod
+4. Leave out the folders `bin`, `obj` and `lib`. The computer makes the first two by itself, and `lib` has the mods of others.
+5. Copy the address of the page, such as `https://github.com/you/lucky-coin`. Write it into your `mod.json` at `homepage` and `updates`, and upload that file again.
+
+## Release your mod
+
+A release is a finished version that players can download. You do this for the first version and for each one after it.
+
+### 1. Set the version
+
+It is the last text in `[BepInPlugin]` in your code. The first release is usually `1.0.0`. Each later one needs a higher number, or nobody gets the update:
+
+```csharp
+// before
+[BepInPlugin("com.yourname.luckycoin", "Lucky Coin", "1.0.0")]
+// after
+[BepInPlugin("com.yourname.luckycoin", "Lucky Coin", "1.1.0")]
+```
+
+| What changed | Which number goes up | Example |
+| :--- | :--- | :--- |
+| You fixed a mistake | the last | `1.0.0 → 1.0.1` |
+| There is something new | the middle | `1.0.1 → 1.1.0` |
+| Old saves or settings don’t work any more | the first | `1.1.0 → 2.0.0` |
+
+### 2. Build it
+
+Open a terminal in the folder of your mod:
+
+```sh
+dotnet build -c Release
+```
+
+Your mod is now in `bin/Release/net35`. It is the `.dll` with the name of your `.csproj`, such as `LuckyCoin.dll`. [Test exactly this file](./testing) in the game.
+
+Then upload the changed code to GitHub, as before.
+
+### 3. Make the release
+
+1. Open the page of your project on GitHub. Click **Releases** on the right, then **Create a new release** or **Draft a new release**.
+2. Click **Select tag** and write `v` and your version, such as `v1.1.0`. Then click **Create new tag**. It has to be the same number as in your code.
+3. Write a title, such as `Lucky Coin 1.1.0`, and below it what is new.
+4. Drag your `.dll` into the box **Attach binaries**. Wait until it is uploaded.
+5. Leave **Set as a pre-release** off. The manager doesn’t see those.
+6. Click **Publish release**.
+
+::: warning Attach the `.dll` itself, not a zip
+The manager can’t open a zip. Attach only one `.dll`, and keep its name the same in each version: `LuckyCoin.dll`, not `LuckyCoin-1.1.0.dll`.
+:::
+
+### 4. Check that it works
+
+For this you need two releases, so do it with your second one.
+
+1. Put the **old** version of your mod into the game and start it.
+2. Open the mod manager with <kbd>F1</kbd> and click your mod. The button **Update** can be clicked.
+3. Click it, quit, and start the game again. The manager now shows the new version.
+
+If there is no update, look at this:
+
+| What to look at | How it has to be |
+| :--- | :--- |
+| `updates` in the `mod.json` of the **old** version | The address of your project on GitHub |
+| Your project | Public |
+| The tag of the release | A higher number than the old version, such as `v1.1.0` |
+| The release | Published, not a draft or a pre-release, with one `.dll` attached |
 
 ## Get on the list
 
-The [mod list](https://github.com/Master3307/BHL-Mod-List) has every mod for the game, and the mod manager shows it to all players. Once your release is out, [ask for a place on it](https://github.com/Master3307/BHL-Mod-List/issues/new/choose).
+The [mod list](https://github.com/Master3307/BHL-Mod-List) has every mod for the game. Mods on it are in the tab **Get mods** of the mod manager, where players install them with one click.
+
+1. Make sure that `mod.json` and `icon.png` are on the first page of your project, not in a folder.
+2. Open [this form](https://github.com/Master3307/BHL-Mod-List/issues/new/choose) and choose **Add a mod**.
+3. Put in the address of your project. Add a wide screenshot if you have one, because the manager shows it.
+4. We look at the mod and its code. Then it goes onto the list, or we write you what is missing.
+
+New versions are looked at too. So for mods on the list, players get an update a little later than you release it.
 
 ## What the manager refuses
 

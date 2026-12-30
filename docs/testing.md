@@ -23,8 +23,8 @@ Write to it with `Logger.LogInfo("...")`. Say what your mod did in a full senten
 
 | What you see | Why |
 | :--- | :--- |
-| Your mod isn’t in the log | It is not in `BepInEx/plugins`, or BepInEx is the 64-bit version |
-| `Could not load ... missing dependencies` | The library is missing |
-| `Undefined target method` | The method’s name is wrong, or it exists more than once |
-| A picture turns white | It needs `HideFlags.DontUnloadUnusedAsset` |
+| Your mod isn’t in the log | Its `.dll` is not in `BepInEx/plugins`, or BepInEx is the 64-bit version. Take the one with `win_x86` in its name. |
+| `Could not load ... missing dependencies` | A mod that yours needs is missing, mostly the library. Put `BHLLibrary.dll` into `BepInEx/plugins`. |
+| `Undefined target method` | The method’s name is wrong, or there are several with this name. Then tell `AccessTools.Method` which one, with the types of its values: `new[] { typeof(int) }` |
+| A picture turns white | The game threw it away. After you make it, write `picture.hideFlags = HideFlags.DontUnloadUnusedAsset;` |
 | A stat grows without end | You add to it in `Update`. Hook `calculateDerivedStats` instead. |

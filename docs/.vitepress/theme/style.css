@@ -351,6 +351,10 @@
 .vp-doc .custom-block :is(p, a, li) {
   color: inherit;
 }
+.vp-doc .custom-block code {
+  background: var(--vp-c-default-soft);
+  color: var(--vp-code-color);
+}
 .vp-doc .custom-block:is(.warning, .danger, .caution) {
   border-left-color: #c8261c;
 }

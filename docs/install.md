@@ -12,7 +12,7 @@ You need the Steam version of Battleheart Legacy, on Windows, Linux or a Steam D
    - **Linux and Steam Deck:** `Install (Linux and Steam Deck).sh`. On a Steam Deck, switch to desktop mode first.
 5. Start the game in Steam, as always.
 
-There is now a puzzle piece on the map and beside your characters. Click it, or press <kbd>F1</kbd>, and you see all your mods. [Go on with the mod manager](./mod-manager.md).
+There is now a puzzle piece on the map and with your characters. Click it, or press <kbd>F1</kbd>, and you see all your mods. [Go on with the mod manager](./mod-manager.md).
 
 > [!TIP]
 > Do you only want some of the mods? Install everything, then turn off what you don’t like. Or do it by hand, as below.
