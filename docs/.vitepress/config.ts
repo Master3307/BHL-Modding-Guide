@@ -17,11 +17,11 @@ export default defineConfig({
   sitemap: { hostname: site },
   head: [
     ['link', { rel: 'icon', href: '/icon.png' }],
-    ['meta', { name: 'theme-color', content: '#12100d' }],
+    ['meta', { name: 'theme-color', content: '#efdcb0', media: '(prefers-color-scheme: light)' }],
+    ['meta', { name: 'theme-color', content: '#12100d', media: '(prefers-color-scheme: dark)' }],
     ['meta', { property: 'og:image', content: `${site}/preview.jpg` }],
   ],
-  // code lies on the game's black in both modes
-  markdown: { theme: 'dark-plus' },
+  markdown: { theme: { light: 'github-light-high-contrast', dark: 'dark-plus' } },
   themeConfig: {
     logo: '/icon.png',
     nav: groups.map(({ title, pages }) => ({ text: title, link: pages[0].link, activeMatch: `^(${pages.map(({ link }) => link).join('|')})$` })),
