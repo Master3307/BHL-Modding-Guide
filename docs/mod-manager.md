@@ -45,7 +45,7 @@ When you open the manager, it looks for new versions. If there is one, the mod s
 
 To check again later, click **Look for updates** at the bottom. A very new version can take a few minutes to show up.
 
-New versions count from the next start of the game. Click **Restart** at the bottom, and the game closes and opens again by itself. You find the button there as soon as something is waiting for a restart, also after you turned a mod off.
+New versions count from the next start of the game. Click **Restart** at the bottom, and the game closes and opens again by itself. You find the button there as soon as something is waiting for a restart, also after you turned a mod off. If you turn it on again, the button goes away, because nothing has changed.
 
 ::: warning Restart on the map
 On the map, your game is saved first. Inside a place, such as a town or a cave, the game can’t save. The manager asks you again there, because what you did in that place would be lost.
