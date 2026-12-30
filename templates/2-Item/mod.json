@@ -1,0 +1,15 @@
+{
+  "name": "Item Template",
+  "description": "Adds the Lucky Coin, a trinket that every shop sells.",
+  "author": "Your name",
+  "homepage": "https://github.com/you/your-mod",
+  "license": "MIT",
+  "updates": "https://github.com/you/your-mod",
+  "needs": [
+    {
+      "guid": "de.mrkoby07.bhl.library",
+      "name": "Library",
+      "link": "https://github.com/Master3307/BHL-Library"
+    }
+  ]
+}

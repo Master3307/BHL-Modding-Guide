@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- The game runs on Unity 2018.2 with the old .NET 3.5 class library. -->
+    <TargetFramework>net35</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Core" Version="5.*" />
+    <PackageReference Include="UnityEngine.Modules" Version="2018.2.21" IncludeAssets="compile" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Put BHLLibrary.dll from github.com/Master3307/BHL-Library/releases into a folder "lib" next to this file. -->
+    <Reference Include="BHLLibrary" HintPath="lib/BHLLibrary.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The mod manager reads these out of the .dll, so there is only one file to share. -->
+    <EmbeddedResource Include="mod.json;icon.png;coin.png" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+  "name": "Window Template",
+  "description": "A window in the style of the game. F4 opens it.",
+  "author": "Your name",
+  "homepage": "https://github.com/you/your-mod",
+  "license": "MIT",
+  "updates": "https://github.com/you/your-mod",
+  "needs": [
+    {
+      "guid": "de.mrkoby07.bhl.library",
+      "name": "Library",
+      "link": "https://github.com/Master3307/BHL-Library"
+    }
+  ]
+}

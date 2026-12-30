@@ -1,0 +1,8 @@
+{
+  "name": "Basic Template",
+  "description": "Walk faster. The smallest useful mod, to start from.",
+  "author": "Your name",
+  "homepage": "https://github.com/you/your-mod",
+  "license": "MIT",
+  "updates": "https://github.com/you/your-mod"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Place Template",
+  "description": "Adds the Old Road to the places of Eston.",
+  "author": "Your name",
+  "homepage": "https://github.com/you/your-mod",
+  "license": "MIT",
+  "updates": "https://github.com/you/your-mod",
+  "needs": [
+    {
+      "guid": "de.mrkoby07.bhl.library",
+      "name": "Library",
+      "link": "https://github.com/Master3307/BHL-Library"
+    }
+  ],
+  "worksWith": [
+    {
+      "guid": "de.mrkoby07.bhl.creativeworld",
+      "name": "Creative World",
+      "link": "https://github.com/Master3307/BHL-Creative-World",
+      "about": "One more place under Eston."
+    }
+  ]
+}
