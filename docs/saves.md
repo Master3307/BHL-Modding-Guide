@@ -94,6 +94,8 @@ If you remove a skill, you don’t get the gold back, and its trainer offers it 
 
 The [Save Editor](https://github.com/Master3307/BHL-Save-Editor) makes a copy of a character each time before it changes something. To go back, click the gear beside your character, then the pencil, and open **Copies**.
 
+Characters you deleted still have their copies there. Click **Delete** and then **Really?** to remove a copy for good.
+
 ## What happens to my save when I remove a mod?
 
 - Things from the mod, such as an outfit or a hair colour, leave the game.
