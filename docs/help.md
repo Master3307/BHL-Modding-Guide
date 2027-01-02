@@ -23,6 +23,22 @@ Is there a file `BepInEx/LogOutput.log` in the game folder? If not, the loader i
 
 See [After a game update](./game-updates.md).
 
+## “Something went wrong”
+
+The mod manager shows this window when the game can’t go on by itself:
+
+<img src="./pictures/crash.webp" alt="The window after the game got stuck while loading, with the buttons Copy report and Start without mods" width="1280" height="720">
+
+- **The game got stuck while loading.** You are back with your characters. What happened since the last save is lost.
+- **An error stopped part of the game.** Does everything still work? Then close the window and play on. If not, click **Back to the characters**.
+- **The game closed unexpectedly last time.** This comes at the next start. If you closed the game by force or your computer shut down, all is well.
+
+**Copy report** copies what happened, so you can send it to somebody who helps you. Your computer’s user name is left out, and nothing is sent by itself.
+
+**Start without mods** starts the game once without any mods. It helps when a character always gets stuck: change the armor there, save, and start normally again. When the game saves without mods, hair colors and items from mods are gone from that character. You can also [get an older copy back](./saves.md).
+
+If the game freezes completely, the window can’t appear. Close the game, and the next start offers the report.
+
 ## The game crashes or behaves strangely
 
 Find out which mod it is:
@@ -46,6 +62,7 @@ Click **Website** in the mod manager, then **Issues** on that page. Write down:
 - what you did, and what happened
 - what you expected instead
 - whether you are on Windows, Linux or a Steam Deck
+- the report, if the window “Something went wrong” appeared: click **Copy report**
 - the log: in the mod manager, open the tab **Log** and click **Copy all**. If the game doesn’t start, take the text from `BepInEx/LogOutput.log`.
 
 You don’t know which mod it is? Then ask on [Discord](https://discord.gg/px86PYjcyB).
