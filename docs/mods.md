@@ -53,6 +53,12 @@ Is there a mod you miss? [Request it here](https://github.com/Master3307/BHL-Mod
 | [Creative World](https://github.com/Master3307/BHL-Creative-World) | An empty meadow to play around in, on the map under Eston |
 | [Save Editor](https://github.com/Master3307/BHL-Save-Editor) | Change quests, skills, crit, speed and more in your save |
 
+## Make mods
+
+| Mod | What it does |
+| :--- | :--- |
+| [Modding Tools](https://github.com/Master3307/BHL-Modding-Tools) | Look inside the running game, change values, and read this guide offline |
+
 Many mods also need the [Library](https://github.com/Master3307/BHL-Library). The mod manager installs it by itself.
 
 ## Which key opens what
@@ -63,6 +69,7 @@ Many mods also need the [Library](https://github.com/Master3307/BHL-Library). Th
 | <kbd>F2</kbd> | A menu of all these menus |
 | <kbd>F3</kbd> | Save Sharing |
 | <kbd>F4</kbd> | Save Editor |
+| <kbd>F5</kbd> | Modding Tools |
 | <kbd>F8</kbd> | Item Spawner |
 | <kbd>F9</kbd> | Enemy Spawner, inside a level |
 | <kbd>F11</kbd> | Cheat Menu |
