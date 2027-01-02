@@ -11,6 +11,10 @@
 - Turn other mods off while you look for a mistake. Then you know that it is yours.
 - Quit the game before you copy the new `.dll`. Windows doesn’t let you replace the file while the game runs.
 
+## Look inside the running game
+
+[BHL Modding Tools](https://github.com/Master3307/BHL-Modding-Tools) are dev tools inside the game, on <kbd>F5</kbd>. Click something in a level to see what it is made of, change values while you play, search the names in the game’s code, or type commands such as `set Database gold 500`. They are new and have no finished download yet, so you have to build them yourself.
+
 ## When building fails
 
 <div class="for-beginners">

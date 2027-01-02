@@ -55,6 +55,8 @@ Copy a folder, rename it, and change what is in it. Each one works as it is.
 - **[BHL Mod Manager](https://github.com/Master3307/BHL-Mod-Manager)** shows, installs and updates mods inside the game, and tells the player about clashes.
 - **[BHL Mod List](https://github.com/Master3307/BHL-Mod-List)** has every mod, and the manager shows it in the game. Yours can be on it too.
 
+- **[BHL Modding Tools](https://github.com/Master3307/BHL-Modding-Tools)** are dev tools inside the game, and have this guide to read offline.
+
 <h2>🔨・Change the guide</h2>
 
 The pages are the Markdown files in `docs`. With [Node.js](https://nodejs.org) installed, `npm install` and `npm run dev` show the site on your computer. Everything on `master` goes online by itself.

@@ -57,3 +57,5 @@ You don’t need to know anything about computers for this.
 You don’t have to be able to program.
 
 <Cards of="make" />
+
+No internet later? [Download the whole guide as one file](https://bhl-modding-guide.master3307.org/guide.html) and open it with a double-click.
