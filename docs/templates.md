@@ -10,6 +10,17 @@ Don’t worry about the code on this page. You don’t have to understand all of
 
 </div>
 
+<div class="for-middle">
+
+Take the one that is closest to your idea. The comments in the code say what each part does and what you can change.
+
+</div>
+
+<div class="for-advanced">
+
+They build against NuGet packages only, with `net35` as the target, and need no file of the game. All but Basic expect the library at `lib/BHLLibrary.dll`. `mod.json` and `icon.png` are built in as resources.
+
+</div>
 
 ## Which one do I need?
 

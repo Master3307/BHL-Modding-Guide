@@ -2,12 +2,28 @@
 
 Mods change the game from the inside. When the game itself changes, a mod may no longer fit. The mod manager tells you which ones.
 
+<div class="for-advanced">
+
+Mods find the game’s methods by name, so a renamed one shows up as an error when the game starts. The yellow warning is separate: the manager compares `game` in `mod.json` with `Application.version`.
+
+</div>
+
 ## Look what still works
+
+<div class="for-beginners">
 
 1. [Make a copy of your saves](./saves.md#make-a-copy) before you play on.
 2. Start the game and open the mod manager with <kbd>F1</kbd>. No puzzle piece on the map? Then run the [installer](./install.md) once more.
 3. Look at the colours in **My mods**.
 4. Click **Look for updates**. If there is a new version of a mod, install it.
+
+</div>
+
+<div class="for-middle for-advanced">
+
+[Make a copy of your saves](./saves.md#make-a-copy), start the game and open **My mods** with <kbd>F1</kbd>. Then click **Look for updates** and install what is new. If the puzzle piece is gone, run the [installer](./install.md) once more.
+
+</div>
 
 <img src="./pictures/game-version.webp" alt="My mods with one mod in yellow, not tested with this game, and one in red, which fails" width="1280" height="720">
 
@@ -38,7 +54,7 @@ Write into `mod.json` which version of the game you tested your mod with:
 
 Is your mod on the [mod list](https://github.com/Master3307/BHL-Mod-List)? Then you don’t need a new version for that. [Tell us](https://github.com/Master3307/BHL-Mod-List/issues/new/choose) that you tested it, and we change the number on the list.
 
-<div class="for-middle">
+<div class="for-middle for-advanced">
 
 ### Find out what broke
 

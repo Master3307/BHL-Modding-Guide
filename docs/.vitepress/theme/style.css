@@ -484,9 +484,6 @@ html {
   justify-content: space-between;
   margin-bottom: 24px;
 }
-.page-tools > p {
-  color: var(--vp-c-text-2);
-}
 .page-tools > div {
   display: flex;
   gap: 8px;
@@ -570,5 +567,26 @@ html {
   ::after {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/* the question on the start page, with the switch beside it */
+.vp-doc .choose {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  margin-top: 32px;
+}
+.vp-doc .choose p {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* On phones, code reaches from edge to edge. In a list, that would only work on the right, so it stays in the list. */
+@media (max-width: 639px) {
+  .vp-doc li div[class*='language-'] {
+    margin-inline: 0;
+    border-radius: 8px;
   }
 }

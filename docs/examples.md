@@ -4,15 +4,29 @@ Small pieces of code for things that many mods do. All of them were tried out in
 
 ## The frame
 
-Every example belongs into this frame:
+<div class="for-beginners">
 
-<div class="for-beginners for-middle">
+Every example goes into the same frame, so set that up first:
 
-Copy the folder `3-Window` of the [templates](./first-mod.md#_1-get-the-template), and [give it the library](./first-mod.md#library). Then replace everything in its `.cs` file with this. If you use several examples, put them below each other.
+1. Copy the folder `3-Window` of the [templates](./first-mod.md#_1-get-the-template).
+2. [Give it the library](./first-mod.md#library).
+3. Open its `.cs` file, delete everything in it, and put in the code below.
+
+Then add the examples you like. If you use several, put them below each other.
 
 </div>
 
+<div class="for-middle">
 
+Every example goes into this frame. Copy the folder `3-Window` of the [templates](./first-mod.md#_1-get-the-template), [give it the library](./first-mod.md#library), and replace everything in its `.cs` file.
+
+</div>
+
+<div class="for-advanced">
+
+Every example goes into this frame. The project needs a reference to `BHLLibrary.dll`, as the [templates](./templates.md) have it.
+
+</div>
 
 ```csharp
 using BattleheartMods;

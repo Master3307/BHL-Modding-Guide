@@ -1,6 +1,24 @@
 # All mods
 
+<div class="for-beginners">
+
+You can use all of these mods together, or only the ones you like. In the game, press <kbd>F1</kbd> and open **Get mods** to install them.
+
+Not sure where to start? Try Hair Colors, Armor Colors and Scrolling. They don’t change how hard the game is.
+
+</div>
+
+<div class="for-middle">
+
 These are the mods we know of. In the game, **Get mods** always has the [newest list](https://github.com/Master3307/BHL-Mod-List), also with mods from other people.
+
+</div>
+
+<div class="for-advanced">
+
+Each name leads to the source code and the releases. The [mod list](https://github.com/Master3307/BHL-Mod-List) has the same mods as `mods.json`, with their GUIDs, versions and SHA-256.
+
+</div>
 
 Is there a mod you miss? [Request it here](https://github.com/Master3307/BHL-Mod-List/issues/new?template=03-request-a-mod.yml). You need a free GitHub account.
 
@@ -50,3 +68,15 @@ Many mods also need the [Library](https://github.com/Master3307/BHL-Library). Th
 | <kbd>F11</kbd> | Cheat Menu |
 
 You can change them all in the mod manager, in the tab **Keys**.
+
+<div class="for-beginners">
+
+You don’t have to remember them: <kbd>F2</kbd> opens a menu with a button for each of these windows.
+
+</div>
+
+<div class="for-advanced">
+
+Each mod keeps its key in its own file in `BepInEx/config`.
+
+</div>

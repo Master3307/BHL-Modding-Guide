@@ -1,12 +1,28 @@
 # The library
 
+<div class="for-beginners">
+
+[BHL Library](https://github.com/Master3307/BHL-Library) is a mod that does nothing by itself for players. It has finished code that other mods use, for example to add an item. You need it as soon as you add something to the game.
+
+It also keeps mods apart. If two mods add an item on their own, both use the same place in the game’s list, and saves break. The library gives each of them its own name.
+
+The [templates](./templates.md) already have everything from this page in them. If the lines below look strange to you, start with the [examples](./examples.md) and come back to look things up.
+
+</div>
+
+<div class="for-middle">
+
 [BHL Library](https://github.com/Master3307/BHL-Library) is a mod that all others share. You need it as soon as you add something to the game.
 
-Why? If two mods add an item on their own, they use the same place in the game’s list, and one of them breaks saves. With the library, everything has a name made of the mod’s GUID and an id, and that name is also what is in the save.
-
-<div class="for-beginners for-middle">
+If two mods add an item on their own, they use the same place in the game’s list, and one of them breaks saves. With the library, everything has a name made of the mod’s GUID and an id, and that name is also what is in the save.
 
 The [templates](./templates.md) already have all this in them, and the [examples](./examples.md) show most of these calls in use.
+
+</div>
+
+<div class="for-advanced">
+
+The game saves items, heads and places as positions in its lists, so two mods that make the same list longer break each other’s saves. [BHL Library](https://github.com/Master3307/BHL-Library) gives out the positions and saves `GUID` and `id` instead. It also shares out files, pause menu entries and buttons.
 
 </div>
 

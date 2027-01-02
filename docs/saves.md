@@ -6,26 +6,61 @@ The mods from this family are made so that your saves also work without them. St
 
 Quit the game first.
 
+<div class="for-beginners">
+
 **Windows**
 
-1. Press <kbd>Windows</kbd> + <kbd>R</kbd>, type `regedit` and press Enter.
-2. Go to `HKEY_CURRENT_USER\Software\Mika Mobile, Inc.\BHLegacy`.
-3. Right-click `BHLegacy`, choose **Export**, and save the file somewhere.
+1. Press <kbd>Windows</kbd> + <kbd>R</kbd>. A small window opens.
+2. Type `regedit` and press <kbd>Enter</kbd>. Windows asks whether you allow it: click **Yes**.
+3. Copy this line into the field at the top of the window and press <kbd>Enter</kbd>:
+
+   ```
+   HKEY_CURRENT_USER\Software\Mika Mobile, Inc.\BHLegacy
+   ```
+
+4. On the left, `BHLegacy` is now marked. Right-click it, choose **Export**, and save the file somewhere you find it again. Don’t change anything else in this window.
 
 **Linux and Steam Deck**
 
-Copy this file to a safe place:
+On a Steam Deck, switch to desktop mode first.
 
-```
-~/.local/share/Steam/steamapps/compatdata/1122490/pfx/user.reg
-```
+1. Open your file manager and press <kbd>Ctrl</kbd> + <kbd>H</kbd>, so that you see hidden folders.
+2. Open this folder. `~` is your own folder:
 
-<div class="for-beginners for-middle">
+   ```
+   ~/.local/share/Steam/steamapps/compatdata/1122490/pfx
+   ```
 
-`~` is your own folder. `.local` is hidden: press <kbd>Ctrl</kbd> + <kbd>H</kbd> in your file manager to see it. On a Steam Deck, switch to desktop mode first. If the game is on another disk or SD card, look for `steamapps` there.
+3. Copy the file `user.reg` to a safe place.
+
+If the game is on another disk or SD card, look for `steamapps` there.
 
 </div>
 
+<div class="for-middle">
+
+- **Windows:** start `regedit`, go to `HKEY_CURRENT_USER\Software\Mika Mobile, Inc.\BHLegacy`, right-click `BHLegacy` and choose **Export**.
+- **Linux and Steam Deck:** copy `~/.local/share/Steam/steamapps/compatdata/1122490/pfx/user.reg`. If the game is on another disk or SD card, look for `steamapps` there.
+
+</div>
+
+<div class="for-advanced">
+
+The saves are Unity’s `PlayerPrefs`. On Windows:
+
+```sh
+reg export "HKCU\Software\Mika Mobile, Inc.\BHLegacy" bhl-saves.reg
+```
+
+On Linux, they are in the registry of the Proton prefix:
+
+```sh
+cp ~/.local/share/Steam/steamapps/compatdata/1122490/pfx/user.reg bhl-user.reg
+```
+
+Proton writes this file a moment after the game has closed, so wait a few seconds.
+
+</div>
 
 ## Get it back
 
@@ -35,6 +70,12 @@ Quit the game first.
 - **Linux and Steam Deck:** put your copy back in the same place.
 
 This brings back all characters as they were. What you played since then is lost.
+
+<div class="for-advanced">
+
+On Windows, importing only overwrites what is in the file. Characters you made later stay.
+
+</div>
 
 ## Save a character as a file
 
@@ -49,8 +90,6 @@ To get one back, or to add one from a friend, click the button with the arrow be
 
 ::: warning The game keeps 20 characters
 With the mod [Bug Fixes](https://github.com/Master3307/BHL-Bug-Fixes), **New** and **Copy** say “All 20 places are taken” when there is no place left. Without it, the game drops the new character without a word. Delete a character that you don’t need before you make the next. Save Sharing shows how many you have.
-
-Without our [Library](https://github.com/Master3307/BHL-Library) (1.1.1 or newer), the game doesn’t tell you: a new or copied character is then simply not saved.
 :::
 
 ## Change crit, speed and other stats

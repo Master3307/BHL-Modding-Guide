@@ -20,6 +20,32 @@ New clothes, new places, a cheat menu, a save editor and more. Play with mods th
 </div>
 </div>
 
+<div class="choose">
+
+How much do you know already?
+
+<Level />
+
+</div>
+
+<div class="for-beginners">
+
+The guide takes you by the hand and explains every click. You can change this at the top of every page.
+
+</div>
+
+<div class="for-middle">
+
+The guide leaves out the clicks you know anyway. You can change this at the top of every page.
+
+</div>
+
+<div class="for-advanced">
+
+The guide comes to the point and tells you how things work inside. You can change this at the top of every page.
+
+</div>
+
 ## Play with mods {#play}
 
 You don’t need to know anything about computers for this.
@@ -28,8 +54,6 @@ You don’t need to know anything about computers for this.
 
 ## Make mods {#make}
 
-You don’t have to be able to program. At the top of a page you choose how much it explains: **Beginner** takes you by the hand, **Medium** leaves out the clicks, and **Advanced** comes to the point.
-
-<Level />
+You don’t have to be able to program.
 
 <Cards of="make" />

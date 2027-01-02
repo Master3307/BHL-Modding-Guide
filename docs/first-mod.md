@@ -159,7 +159,7 @@ Now give the mod its own name. Do this before you share it.
 
 | Where | What to change | Example |
 | :--- | :--- | :--- |
-| `BasicPlugin.cs`, behind `Guid =` | The name that only computers see. You [make it up](./publishing.md#guid). | `com.yourname.fastwalking` |
+| `BasicPlugin.cs`, behind `Guid =` | The name by which the game and other mods know yours. You [make it up](./publishing.md#guid). | `com.yourname.fastwalking` |
 | `BasicPlugin.cs`, in `[BepInPlugin(…)]` | The name for people | `Fast Walking` |
 | The name of the file `BasicTemplate.csproj` | Your mod’s file gets this name. Keep the ending. | `FastWalking.csproj` |
 | `mod.json` | [What players read](./publishing.md#describe-your-mod) in the mod manager | |

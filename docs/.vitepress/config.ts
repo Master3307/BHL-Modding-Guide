@@ -45,7 +45,10 @@ export default defineConfig({
     notFound: { title: 'This page doesn’t exist', quote: 'The link may be old, or there is a typo in it.', linkText: 'Go to the start', linkLabel: 'Go to the start' },
   },
   transformPageData(page, { siteConfig }) {
-    page.frontmatter.levels = readFileSync(resolve(siteConfig.srcDir, page.filePath), 'utf8').includes('<div class="for-');
+    // the switch is on every page, so it has to change something on every page
+    const text = readFileSync(resolve(siteConfig.srcDir, page.filePath), 'utf8');
+    const missing = ['beginners', 'middle', 'advanced'].filter((level) => !new RegExp(`^<div class="[^"]*for-${level}`, 'm').test(text));
+    if (missing.length) throw new Error(`${page.filePath} has no text for ${missing.join(' and ')}`);
     const entry = pages.find(({ link }) => `${link.slice(1)}.md` === page.relativePath);
     if (entry) page.description = entry.about;
   },
@@ -64,7 +67,7 @@ export default defineConfig({
     const texts = pages.map(({ link }) => {
       const file = `${resolve(srcDir, link.slice(1))}.md`;
       return readFileSync(file, 'utf8')
-        .replace(/^<div class="for-(\w+)">$/gm, '*[for $1]*')
+        .replace(/^<div class="for-([\w -]+)">$/gm, (_, levels) => `*[for ${levels.replaceAll(' for-', ' and ')}]*`)
         .replace(/^<\/div>$/gm, '*[for everybody]*')
         .replace(/^<<< (\S+)$/gm, (_, code) => `\`\`\`cs\n${readFileSync(resolve(dirname(file), code), 'utf8').trim()}\n\`\`\``);
     });

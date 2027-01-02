@@ -13,6 +13,8 @@
 
 ## When building fails
 
+<div class="for-beginners">
+
 The terminal then has red lines like this one:
 
 ```
@@ -20,6 +22,22 @@ BasicPlugin.cs(14,9): error CS1002: ; expected
 ```
 
 It says: in the file `BasicPlugin.cs`, line 14, sign 9, a `;` is missing. **Look at the first error only.** The others often come from it. Correct it, save, and build again.
+
+</div>
+
+<div class="for-middle">
+
+Look at the **first** error only, because the others often come from it. `BasicPlugin.cs(14,9)` is the file, the line and the sign.
+
+</div>
+
+<div class="for-advanced">
+
+These come up most often with mods for this game. If a type from a newer .NET is missing, [the runtime doesn’t have it](./code-basics.md#the-runtime).
+
+</div>
+
+<div class="for-beginners for-middle">
 
 | Error | What it means |
 | :--- | :--- |
@@ -33,7 +51,22 @@ It says: in the file `BasicPlugin.cs`, line 14, sign 9, a `;` is missing. **Look
 
 Yellow lines with `warning` are only hints. The mod is built anyway.
 
+</div>
+
+<div class="for-advanced">
+
+| Error | What it means |
+| :--- | :--- |
+| `CS0246` with `BattleheartMods` or `Library` | The file [`lib/BHLLibrary.dll`](./library.md) is missing. Take it from `BepInEx/plugins`. |
+| `CS0246` with `ValueTuple`, `Task` or `Span` | Not in .NET 3.5 |
+| `NU1301` | NuGet can’t be reached, or `NuGet.config` from the template is missing. BepInEx and Unity’s modules have feeds of their own. |
+| `MSB1003` | You aren’t in the folder with the `.csproj`. |
+
+</div>
+
 ## Look into the log
+
+<div class="for-beginners">
 
 The log says what each mod did and what went wrong. In the game, press <kbd>F1</kbd> and open the tab [**Log**](./mod-manager.md#read-the-log). Click **Console window** there to see it live beside the game. The same text is in `BepInEx/LogOutput.log`, also if the game doesn’t start.
 
@@ -42,6 +75,24 @@ Your mod can write into it too. That is the best way to find out whether your co
 ```csharp
 Logger.LogInfo("The hero has a new level.");
 ```
+
+</div>
+
+<div class="for-middle">
+
+It is in the tab [**Log**](./mod-manager.md#read-the-log) behind <kbd>F1</kbd>, and in `BepInEx/LogOutput.log`. **Console window** in that tab shows it live beside the game. Write into it yourself to see whether your code runs:
+
+```csharp
+Logger.LogInfo("The hero has a new level.");
+```
+
+</div>
+
+<div class="for-advanced">
+
+It is in `BepInEx/LogOutput.log`, and in the tab [**Log**](./mod-manager.md#read-the-log) behind <kbd>F1</kbd>. **Console window** there shows it live. Use the `Logger` of your plugin.
+
+</div>
 
 In a `static` method, `Logger` isn’t there. Keep it when the mod starts:
 
@@ -70,8 +121,20 @@ MyPlugin.GoldForLevel (System.Object __instance)
 MotherBrain_Ground.levelUp ()
 ```
 
+<div class="for-beginners for-middle">
+
 - The first line says what went wrong. `NullReferenceException` is the most common one: your code used something that isn’t there, such as a field with a wrong name.
 - The lines below say where, the innermost first. Look for the first one with a name from your mod. Here it is `GoldForLevel`.
+
+</div>
+
+<div class="for-advanced">
+
+The innermost frame is at the top, so look for the first one with a type of yours. Here it is `GoldForLevel`. A `NullReferenceException` often means that `AccessTools` found nothing under the name you gave it: it then answers with `null` instead of an error.
+
+Coroutines of the game show up as `MoveNext` of a class such as `$loadEnvironment$1886`.
+
+</div>
 
 ## What to try
 

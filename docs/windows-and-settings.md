@@ -2,6 +2,12 @@
 
 ## Settings
 
+<div class="for-advanced">
+
+The mod manager reads the `ConfigFile` of each plugin. The library’s `Panel` is a `MonoBehaviour` that draws with IMGUI.
+
+</div>
+
 You don’t have to draw anything for settings. Everything you make with `Config.Bind` in `Awake` appears in the mod manager, with the right control for it:
 
 ```csharp
@@ -57,7 +63,7 @@ If you draw something outside of a window, write `GUI.color = Panel.Light(brain)
 
 The window is always 720 high. Use `Width` for the rest, it depends on the screen.
 
-Give your plugin a method `public void OpenMenu()`, then your window is in the menu of all mod menus (<kbd>F2</kbd>), and the mod manager has an "Open" button for it.
+Give your plugin a method `public void OpenMenu()`, then your window is in the menu of all mod menus (<kbd>F2</kbd>), and the mod manager has an **Open** button for it.
 
 <div class="for-beginners for-middle">
 
@@ -114,6 +120,6 @@ public class MyWindow : Panel
 
 ## To look native
 
-- Short words on buttons, as in the game: "Turn off", not "Disable this feature".
+- Short words on buttons, as in the game: “Turn off”, not “Disable this feature”.
 - Explain things on the paper at the bottom, not in the black part.
 - Check it in a small window and on a wide screen.
