@@ -20,6 +20,7 @@ Is there a mod you miss? [Request it here](https://github.com/Master3307/BHL-Mod
 | [Mod Manager](https://github.com/Master3307/BHL-Mod-Manager) | Get, update and set up mods inside the game |
 | [Pause Menu](https://github.com/Master3307/BHL-Pause-Menu) | The game’s options, mod menus and mod settings in the pause menu |
 | [Scrolling](https://github.com/Master3307/BHL-Scrolling) | Use the mouse wheel in your inventory and other lists |
+| [Bug Fixes](https://github.com/Master3307/BHL-Bug-Fixes) | Repairs small mistakes of the game itself |
 | [Drops and Shops](https://github.com/Master3307/BHL-Drops-And-Shops) | Shops have every item, and enemies drop more |
 | [Save Sharing](https://github.com/Master3307/BHL-Save-Sharing) | Send your characters to friends, and add theirs |
 | [Quest Places](https://github.com/Master3307/BHL-Quest-Places) | Go back to places that vanish after their quest |

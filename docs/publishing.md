@@ -104,6 +104,7 @@ If your mod can’t run without another one, such as the library, say so in two 
 | Mod | GUID |
 | :--- | :--- |
 | Armor Colors | `de.mrkoby07.bhl.armorcolors` |
+| Bug Fixes | `de.mrkoby07.bhl.bugfixes` |
 | Cheat Menu | `de.mrkoby07.bhl.cheatmenu` |
 | Creative World | `de.mrkoby07.bhl.creativeworld` |
 | Drops and Shops | `de.mrkoby07.bhl.dropsandshops` |
