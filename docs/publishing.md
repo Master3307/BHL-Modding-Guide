@@ -69,6 +69,8 @@ In the basic template it is one line further down, at `Guid = "com.example.basic
 
 Put a picture called `icon.png` next to `mod.json`. It should be square, 256 × 256 pixels. Without one, players see the first letter of the name.
 
+Should it look like the icons of the other mods? Take the [empty wooden background](https://github.com/Master3307/BHL-Modding-Guide/raw/master/templates/icon-background.png) and draw your picture on it. Simple shapes with a dark outline fit best, because the icon is small in the game. Leave some room to the frame.
+
 ### Mods that yours needs
 
 If your mod can’t run without another one, such as the library, say so in two places.
