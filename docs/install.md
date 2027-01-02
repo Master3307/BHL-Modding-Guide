@@ -47,6 +47,10 @@ Mods need a loader called BepInEx. It starts together with the game and brings i
 
 ## Take everything out again
 
-Run `Remove (Windows).bat` or `Remove (Linux and Steam Deck).sh` from the same folder. If you did it by hand, delete `BepInEx`, `winhttp.dll` and `doorstop_config.ini` from the game folder, and on Linux take out the launch options again.
+1. Quit the game.
+2. Open the folder you unpacked from **Battleheart-Legacy-Mods.zip** when you installed the mods. You don’t have it anymore? [Download the zip again](https://github.com/Master3307/BHL-Mod-Manager/releases/latest) and unpack it.
+3. Double-click `Remove (Windows).bat` or `Remove (Linux and Steam Deck).sh`.
+
+If you installed the mods by hand, delete `BepInEx`, `winhttp.dll` and `doorstop_config.ini` from the game folder, and on Linux take out the launch options again.
 
 The game is then as it was before. Your saves keep working, but things from mods are gone, such as an outfit you wore.
