@@ -13,6 +13,8 @@ Click the puzzle piece on the map or with your characters, or press <kbd>F1</kbd
 
 <img src="./pictures/browser.webp" alt="The list of all mods in the game, with a picture and an Install button" width="1280" height="720">
 
+The game reads the list when you open the mod manager for the first time. To see mods that came out since then, click **Look for new mods**. A very new one can take a few minutes to show up.
+
 Is a mod not on the list? Copy the link of its GitHub page, then click **Add from copied link**.
 
 ## Change settings
